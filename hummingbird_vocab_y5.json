@@ -1,0 +1,6573 @@
+{
+  "meta": {
+    "name": "Hummingbird Vocabulary Corpus - Year 5",
+    "version": "1.0",
+    "yearBand": 5,
+    "purpose": "Comprehensive Year 5 band for 11+ preparation (selective-school grade)",
+    "categories": [
+      "abstractNoun",
+      "character",
+      "connective",
+      "emotion",
+      "imagery",
+      "movement",
+      "sensory",
+      "setting",
+      "verb"
+    ],
+    "count": 212,
+    "notes": "Tier 2 high-utility words, even depth across categories. Morphology filled only where the root is genuine. sourceText left null where attribution is uncertain."
+  },
+  "words": [
+    {
+      "id": "content",
+      "headword": "content",
+      "partOfSpeech": "adjective",
+      "definition": "calmly happy and satisfied",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 2,
+      "connotation": "positive",
+      "synonyms": [
+        "satisfied",
+        "pleased"
+      ],
+      "antonyms": [
+        "restless",
+        "discontent"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "She felt content sitting quietly by the warm fire.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "calmly happy and satisfied",
+          "synonyms": [
+            "satisfied",
+            "pleased"
+          ],
+          "antonyms": [
+            "restless",
+            "discontent"
+          ],
+          "exampleSentence": "She felt content sitting quietly by the warm fire.",
+          "connotation": "positive"
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "what is contained in something; the subject matter",
+          "synonyms": [
+            "substance",
+            "material"
+          ],
+          "antonyms": [],
+          "exampleSentence": "The content of the letter surprised everyone.",
+          "connotation": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "cheerful",
+      "headword": "cheerful",
+      "partOfSpeech": "adjective",
+      "definition": "visibly happy and bright",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 3,
+      "connotation": "positive",
+      "synonyms": [
+        "merry",
+        "jolly"
+      ],
+      "antonyms": [
+        "glum",
+        "sullen"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "His cheerful whistle echoed down the corridor.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "delighted",
+      "headword": "delighted",
+      "partOfSpeech": "adjective",
+      "definition": "very pleased and happy",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 4,
+      "connotation": "positive",
+      "synonyms": [
+        "thrilled",
+        "overjoyed"
+      ],
+      "antonyms": [
+        "dismayed",
+        "disappointed"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The children were delighted when the snow began to fall.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "joyful",
+      "headword": "joyful",
+      "partOfSpeech": "adjective",
+      "definition": "full of joy",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 4,
+      "connotation": "positive",
+      "synonyms": [
+        "gleeful",
+        "jubilant"
+      ],
+      "antonyms": [
+        "sorrowful",
+        "mournful"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "A joyful cheer erupted from the crowd.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "gleeful",
+      "headword": "gleeful",
+      "partOfSpeech": "adjective",
+      "definition": "full of lively, mischievous joy",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 4,
+      "connotation": "positive",
+      "synonyms": [
+        "joyful",
+        "exultant"
+      ],
+      "antonyms": [
+        "miserable",
+        "glum"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "With a gleeful grin she unwrapped the gift.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "elated",
+      "headword": "elated",
+      "partOfSpeech": "adjective",
+      "definition": "extremely happy and excited",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 5,
+      "connotation": "positive",
+      "synonyms": [
+        "overjoyed",
+        "exhilarated"
+      ],
+      "antonyms": [
+        "dejected",
+        "crushed"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "He was elated to learn he had won the scholarship.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "jubilant",
+      "headword": "jubilant",
+      "partOfSpeech": "adjective",
+      "definition": "triumphantly joyful",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 5,
+      "connotation": "positive",
+      "synonyms": [
+        "exultant",
+        "rejoicing"
+      ],
+      "antonyms": [
+        "despondent",
+        "downcast"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The jubilant team paraded the trophy around the pitch.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "gloomy",
+      "headword": "gloomy",
+      "partOfSpeech": "adjective",
+      "definition": "low-spirited and without cheer",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 3,
+      "connotation": "negative",
+      "synonyms": [
+        "glum",
+        "morose"
+      ],
+      "antonyms": [
+        "cheerful",
+        "bright"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The gloomy boy stared at the rain-streaked window.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "glum",
+      "headword": "glum",
+      "partOfSpeech": "adjective",
+      "definition": "quietly miserable and sulky",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 3,
+      "connotation": "negative",
+      "synonyms": [
+        "sullen",
+        "morose"
+      ],
+      "antonyms": [
+        "cheerful",
+        "merry"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "She sat glum and silent throughout the journey.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "miserable",
+      "headword": "miserable",
+      "partOfSpeech": "adjective",
+      "definition": "deeply unhappy and wretched",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 4,
+      "connotation": "negative",
+      "synonyms": [
+        "wretched",
+        "woeful"
+      ],
+      "antonyms": [
+        "delighted",
+        "content"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Soaked and cold, they trudged home feeling miserable.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "dejected",
+      "headword": "dejected",
+      "partOfSpeech": "adjective",
+      "definition": "sad and disheartened",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 4,
+      "connotation": "negative",
+      "synonyms": [
+        "downcast",
+        "crestfallen"
+      ],
+      "antonyms": [
+        "elated",
+        "buoyant"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Dejected after the loss, the players left the field.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "sorrowful",
+      "headword": "sorrowful",
+      "partOfSpeech": "adjective",
+      "definition": "full of deep sadness",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 4,
+      "connotation": "negative",
+      "synonyms": [
+        "mournful",
+        "grief-stricken"
+      ],
+      "antonyms": [
+        "joyful",
+        "gleeful"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "A sorrowful tune drifted from the old piano.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "despondent",
+      "headword": "despondent",
+      "partOfSpeech": "adjective",
+      "definition": "in low spirits from loss of hope",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 5,
+      "connotation": "negative",
+      "synonyms": [
+        "disheartened",
+        "hopeless"
+      ],
+      "antonyms": [
+        "hopeful",
+        "optimistic"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "He grew despondent when no reply ever came.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "forlorn",
+      "headword": "forlorn",
+      "partOfSpeech": "adjective",
+      "definition": "lonely, sad and abandoned",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 5,
+      "connotation": "negative",
+      "synonyms": [
+        "desolate",
+        "wretched"
+      ],
+      "antonyms": [
+        "content",
+        "cheerful"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "A forlorn dog waited at the empty gate.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "uneasy",
+      "headword": "uneasy",
+      "partOfSpeech": "adjective",
+      "definition": "slightly worried and unsettled",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 2,
+      "connotation": "negative",
+      "synonyms": [
+        "anxious",
+        "apprehensive"
+      ],
+      "antonyms": [
+        "relaxed",
+        "assured"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "An uneasy hush fell over the darkened hall.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "nervous",
+      "headword": "nervous",
+      "partOfSpeech": "adjective",
+      "definition": "worried and tense",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 2,
+      "connotation": "negative",
+      "synonyms": [
+        "jittery",
+        "on edge"
+      ],
+      "antonyms": [
+        "calm",
+        "composed"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "She felt nervous as she waited to perform.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "anxious",
+      "headword": "anxious",
+      "partOfSpeech": "adjective",
+      "definition": "worried about what might happen",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 3,
+      "connotation": "negative",
+      "synonyms": [
+        "fretful",
+        "apprehensive"
+      ],
+      "antonyms": [
+        "calm",
+        "untroubled"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "He was anxious about the results all morning.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "apprehensive",
+      "headword": "apprehensive",
+      "partOfSpeech": "adjective",
+      "definition": "uneasy that something bad may come",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 4,
+      "connotation": "negative",
+      "synonyms": [
+        "fearful",
+        "wary"
+      ],
+      "antonyms": [
+        "confident",
+        "assured"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The new pupil looked apprehensive on her first day.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "alarmed",
+      "headword": "alarmed",
+      "partOfSpeech": "adjective",
+      "definition": "suddenly frightened",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 4,
+      "connotation": "negative",
+      "synonyms": [
+        "startled",
+        "panicked"
+      ],
+      "antonyms": [
+        "calm",
+        "unfazed"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "They were alarmed by the crash from the kitchen.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "terrified",
+      "headword": "terrified",
+      "partOfSpeech": "adjective",
+      "definition": "extremely afraid",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 5,
+      "connotation": "negative",
+      "synonyms": [
+        "petrified",
+        "horrified"
+      ],
+      "antonyms": [
+        "fearless",
+        "unafraid"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The hikers were terrified when the storm broke overhead.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "petrified",
+      "headword": "petrified",
+      "partOfSpeech": "adjective",
+      "definition": "so frightened you cannot move",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 6,
+      "connotation": "negative",
+      "synonyms": [
+        "paralysed",
+        "aghast"
+      ],
+      "antonyms": [
+        "composed",
+        "calm"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Petrified, she could not move as the shadow drew near.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "annoyed",
+      "headword": "annoyed",
+      "partOfSpeech": "adjective",
+      "definition": "mildly angry and bothered",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 2,
+      "connotation": "negative",
+      "synonyms": [
+        "irritated",
+        "irked"
+      ],
+      "antonyms": [
+        "pleased",
+        "content"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "He was annoyed that his game was interrupted again.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "irritated",
+      "headword": "irritated",
+      "partOfSpeech": "adjective",
+      "definition": "persistently bothered and impatient",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 2,
+      "connotation": "negative",
+      "synonyms": [
+        "annoyed",
+        "exasperated"
+      ],
+      "antonyms": [
+        "soothed",
+        "content"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The constant tapping left her irritated.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "indignant",
+      "headword": "indignant",
+      "partOfSpeech": "adjective",
+      "definition": "angry at something unfair",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 4,
+      "connotation": "negative",
+      "synonyms": [
+        "affronted",
+        "outraged"
+      ],
+      "antonyms": [
+        "accepting",
+        "content"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": "in",
+        "suffix": "ant",
+        "rootFamilyId": "dign-worthy"
+      },
+      "exampleSentence": "She was indignant at being blamed unfairly.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "furious",
+      "headword": "furious",
+      "partOfSpeech": "adjective",
+      "definition": "very angry",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 5,
+      "connotation": "negative",
+      "synonyms": [
+        "enraged",
+        "irate"
+      ],
+      "antonyms": [
+        "calm",
+        "placid"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The coach was furious about the careless error.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "enraged",
+      "headword": "enraged",
+      "partOfSpeech": "adjective",
+      "definition": "filled with violent anger",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 5,
+      "connotation": "negative",
+      "synonyms": [
+        "infuriated",
+        "incensed"
+      ],
+      "antonyms": [
+        "serene",
+        "pacified"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The enraged bull charged across the field.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "astonished",
+      "headword": "astonished",
+      "partOfSpeech": "adjective",
+      "definition": "greatly surprised",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 4,
+      "connotation": "neutral",
+      "synonyms": [
+        "amazed",
+        "astounded"
+      ],
+      "antonyms": [
+        "unmoved",
+        "indifferent"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "We were astonished by the magician's final trick.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "serene",
+      "headword": "serene",
+      "partOfSpeech": "adjective",
+      "definition": "peaceful and untroubled",
+      "tier": 2,
+      "semanticField": "emotion",
+      "intensityRank": 4,
+      "connotation": "positive",
+      "synonyms": [
+        "tranquil",
+        "placid"
+      ],
+      "antonyms": [
+        "agitated",
+        "frantic"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "A serene calm settled over the moonlit lake.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "whispered",
+      "headword": "whispered",
+      "partOfSpeech": "verb",
+      "definition": "said very softly",
+      "tier": 2,
+      "semanticField": "verb",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "murmured",
+        "breathed"
+      ],
+      "antonyms": [
+        "shouted",
+        "bellowed"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "He whispered the secret so no one else could hear.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "murmured",
+      "headword": "murmured",
+      "partOfSpeech": "verb",
+      "definition": "said in a low, soft voice",
+      "tier": 2,
+      "semanticField": "verb",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "whispered",
+        "muttered"
+      ],
+      "antonyms": [
+        "yelled",
+        "shouted"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "She murmured a reply and turned away.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "muttered",
+      "headword": "muttered",
+      "partOfSpeech": "verb",
+      "definition": "said quietly and unclearly, often crossly",
+      "tier": 2,
+      "semanticField": "verb",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "mumbled",
+        "grumbled"
+      ],
+      "antonyms": [
+        "announced",
+        "proclaimed"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "He muttered crossly under his breath.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "mumbled",
+      "headword": "mumbled",
+      "partOfSpeech": "verb",
+      "definition": "said unclearly and too quietly",
+      "tier": 2,
+      "semanticField": "verb",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "muttered",
+        "mused"
+      ],
+      "antonyms": [
+        "enunciated",
+        "declared"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The shy boy mumbled his name to the teacher.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "declared",
+      "headword": "declared",
+      "partOfSpeech": "verb",
+      "definition": "said firmly and openly",
+      "tier": 2,
+      "semanticField": "verb",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "announced",
+        "proclaimed"
+      ],
+      "antonyms": [
+        "whispered",
+        "muttered"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "\"We will not give up,\" she declared boldly.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "announced",
+      "headword": "announced",
+      "partOfSpeech": "verb",
+      "definition": "made known publicly and clearly",
+      "tier": 2,
+      "semanticField": "verb",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "declared",
+        "proclaimed"
+      ],
+      "antonyms": [
+        "concealed",
+        "whispered"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The head announced the winners at assembly.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "exclaimed",
+      "headword": "exclaimed",
+      "partOfSpeech": "verb",
+      "definition": "cried out suddenly with feeling",
+      "tier": 2,
+      "semanticField": "verb",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "cried",
+        "burst out"
+      ],
+      "antonyms": [
+        "whispered",
+        "murmured"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "\"What a view!\" she exclaimed in wonder.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "retorted",
+      "headword": "retorted",
+      "partOfSpeech": "verb",
+      "definition": "replied sharply and quickly",
+      "tier": 2,
+      "semanticField": "verb",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "snapped",
+        "countered"
+      ],
+      "antonyms": [
+        "agreed",
+        "conceded"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "\"That isn't my fault!\" he retorted at once.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "stammered",
+      "headword": "stammered",
+      "partOfSpeech": "verb",
+      "definition": "said with nervous pauses and repeats",
+      "tier": 2,
+      "semanticField": "verb",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "stuttered",
+        "faltered"
+      ],
+      "antonyms": [
+        "asserted",
+        "declared"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "He stammered an apology, his cheeks burning.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "pleaded",
+      "headword": "pleaded",
+      "partOfSpeech": "verb",
+      "definition": "begged earnestly",
+      "tier": 2,
+      "semanticField": "verb",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "begged",
+        "implored"
+      ],
+      "antonyms": [
+        "demanded",
+        "commanded"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "\"Please stay,\" she pleaded softly.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "protested",
+      "headword": "protested",
+      "partOfSpeech": "verb",
+      "definition": "objected strongly",
+      "tier": 2,
+      "semanticField": "verb",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "objected",
+        "complained"
+      ],
+      "antonyms": [
+        "agreed",
+        "consented"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The pupils protested when the trip was cancelled.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "glanced",
+      "headword": "glanced",
+      "partOfSpeech": "verb",
+      "definition": "looked quickly",
+      "tier": 2,
+      "semanticField": "verb",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "peeked",
+        "glimpsed"
+      ],
+      "antonyms": [
+        "stared",
+        "gazed"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "She glanced at the clock and gasped.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "peered",
+      "headword": "peered",
+      "partOfSpeech": "verb",
+      "definition": "looked closely and with effort",
+      "tier": 2,
+      "semanticField": "verb",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "squinted",
+        "scrutinised"
+      ],
+      "antonyms": [
+        "glanced",
+        "ignored"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "He peered into the misty darkness of the cave.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "glared",
+      "headword": "glared",
+      "partOfSpeech": "verb",
+      "definition": "stared angrily",
+      "tier": 2,
+      "semanticField": "verb",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "scowled",
+        "glowered"
+      ],
+      "antonyms": [
+        "beamed",
+        "smiled"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "She glared at him until he looked away.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "gazed",
+      "headword": "gazed",
+      "partOfSpeech": "verb",
+      "definition": "looked steadily for a long time",
+      "tier": 2,
+      "semanticField": "verb",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "stared",
+        "contemplated"
+      ],
+      "antonyms": [
+        "glanced",
+        "glimpsed"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "They gazed at the stars for hours.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "observed",
+      "headword": "observed",
+      "partOfSpeech": "verb",
+      "definition": "watched carefully and noticed",
+      "tier": 2,
+      "semanticField": "verb",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "watched",
+        "studied"
+      ],
+      "antonyms": [
+        "ignored",
+        "overlooked"
+      ],
+      "morphology": {
+        "root": "serv",
+        "prefix": "ob",
+        "suffix": null,
+        "rootFamilyId": "serv-watch"
+      },
+      "exampleSentence": "The scientist observed how the seedlings grew.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "scanned",
+      "headword": "scanned",
+      "partOfSpeech": "verb",
+      "definition": "looked over quickly to find something",
+      "tier": 2,
+      "semanticField": "verb",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "searched",
+        "skimmed"
+      ],
+      "antonyms": [
+        "pored over",
+        "studied"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "She scanned the crowd for a familiar face.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "nibbled",
+      "headword": "nibbled",
+      "partOfSpeech": "verb",
+      "definition": "ate in small, gentle bites",
+      "tier": 2,
+      "semanticField": "verb",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "picked",
+        "gnawed"
+      ],
+      "antonyms": [
+        "devoured",
+        "gorged"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The mouse nibbled at the corner of the cheese.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "devoured",
+      "headword": "devoured",
+      "partOfSpeech": "verb",
+      "definition": "ate hungrily and quickly",
+      "tier": 2,
+      "semanticField": "verb",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "gobbled",
+        "wolfed"
+      ],
+      "antonyms": [
+        "nibbled",
+        "picked"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Starving, he devoured his dinner in minutes.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "savoured",
+      "headword": "savoured",
+      "partOfSpeech": "verb",
+      "definition": "enjoyed slowly and fully",
+      "tier": 2,
+      "semanticField": "verb",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "relished",
+        "appreciated"
+      ],
+      "antonyms": [
+        "gulped",
+        "bolted"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "She savoured every spoonful of the warm soup.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "seized",
+      "headword": "seized",
+      "partOfSpeech": "verb",
+      "definition": "took hold of suddenly and firmly",
+      "tier": 2,
+      "semanticField": "verb",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "grabbed",
+        "grasped"
+      ],
+      "antonyms": [
+        "released",
+        "dropped"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "He seized the rope just before it slipped away.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "hurled",
+      "headword": "hurled",
+      "partOfSpeech": "verb",
+      "definition": "threw with great force",
+      "tier": 2,
+      "semanticField": "verb",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "flung",
+        "launched"
+      ],
+      "antonyms": [
+        "caught",
+        "dropped"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "She hurled the ball across the playground.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "examined",
+      "headword": "examined",
+      "partOfSpeech": "verb",
+      "definition": "looked at very carefully to learn about",
+      "tier": 2,
+      "semanticField": "verb",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "inspected",
+        "studied"
+      ],
+      "antonyms": [
+        "overlooked",
+        "ignored"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The vet examined the injured wing gently.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "demolished",
+      "headword": "demolished",
+      "partOfSpeech": "verb",
+      "definition": "completely destroyed or knocked down",
+      "tier": 2,
+      "semanticField": "verb",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "flattened",
+        "razed"
+      ],
+      "antonyms": [
+        "built",
+        "constructed"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The diggers demolished the old warehouse.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "strode",
+      "headword": "strode",
+      "partOfSpeech": "verb",
+      "definition": "walked with long, confident steps",
+      "tier": 2,
+      "semanticField": "movement",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "marched",
+        "paced"
+      ],
+      "antonyms": [
+        "shuffled",
+        "dawdled"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "He strode confidently onto the stage.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "sauntered",
+      "headword": "sauntered",
+      "partOfSpeech": "verb",
+      "definition": "walked in a slow, relaxed way",
+      "tier": 2,
+      "semanticField": "movement",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "strolled",
+        "ambled"
+      ],
+      "antonyms": [
+        "hurried",
+        "rushed"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "She sauntered along the beach without a care.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "ambled",
+      "headword": "ambled",
+      "partOfSpeech": "verb",
+      "definition": "walked at a leisurely pace",
+      "tier": 2,
+      "semanticField": "movement",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "strolled",
+        "sauntered"
+      ],
+      "antonyms": [
+        "sprinted",
+        "dashed"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The old dog ambled slowly down the lane.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "strolled",
+      "headword": "strolled",
+      "partOfSpeech": "verb",
+      "definition": "walked in a slow, pleasant way",
+      "tier": 2,
+      "semanticField": "movement",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "sauntered",
+        "ambled"
+      ],
+      "antonyms": [
+        "raced",
+        "charged"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "They strolled through the park after lunch.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "trudged",
+      "headword": "trudged",
+      "partOfSpeech": "verb",
+      "definition": "walked slowly with heavy steps",
+      "tier": 2,
+      "semanticField": "movement",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "plodded",
+        "lumbered"
+      ],
+      "antonyms": [
+        "skipped",
+        "bounded"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "They trudged home through the heavy mud.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "plodded",
+      "headword": "plodded",
+      "partOfSpeech": "verb",
+      "definition": "walked slowly and wearily",
+      "tier": 2,
+      "semanticField": "movement",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "trudged",
+        "lumbered"
+      ],
+      "antonyms": [
+        "darted",
+        "skipped"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The tired pony plodded up the steep hill.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "marched",
+      "headword": "marched",
+      "partOfSpeech": "verb",
+      "definition": "walked with firm, regular steps",
+      "tier": 2,
+      "semanticField": "movement",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "strode",
+        "paraded"
+      ],
+      "antonyms": [
+        "dawdled",
+        "shuffled"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The soldiers marched across the square.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "shuffled",
+      "headword": "shuffled",
+      "partOfSpeech": "verb",
+      "definition": "walked dragging the feet slowly",
+      "tier": 2,
+      "semanticField": "movement",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "shambled",
+        "scuffed"
+      ],
+      "antonyms": [
+        "strode",
+        "sprinted"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "He shuffled sleepily into the kitchen.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "sprinted",
+      "headword": "sprinted",
+      "partOfSpeech": "verb",
+      "definition": "ran at full speed",
+      "tier": 2,
+      "semanticField": "movement",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "raced",
+        "bolted"
+      ],
+      "antonyms": [
+        "crawled",
+        "dawdled"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "She sprinted to catch the departing bus.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "darted",
+      "headword": "darted",
+      "partOfSpeech": "verb",
+      "definition": "moved quickly and suddenly",
+      "tier": 2,
+      "semanticField": "movement",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "dashed",
+        "shot"
+      ],
+      "antonyms": [
+        "ambled",
+        "lingered"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "A fish darted between the rocks.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "dashed",
+      "headword": "dashed",
+      "partOfSpeech": "verb",
+      "definition": "ran quickly and urgently",
+      "tier": 2,
+      "semanticField": "movement",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "sprinted",
+        "bolted"
+      ],
+      "antonyms": [
+        "strolled",
+        "ambled"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "He dashed across the road as the rain fell.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "scurried",
+      "headword": "scurried",
+      "partOfSpeech": "verb",
+      "definition": "moved hurriedly with short steps",
+      "tier": 2,
+      "semanticField": "movement",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "scampered",
+        "scuttled"
+      ],
+      "antonyms": [
+        "sauntered",
+        "strolled"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The children scurried indoors as the rain began.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "scampered",
+      "headword": "scampered",
+      "partOfSpeech": "verb",
+      "definition": "ran playfully with quick light steps",
+      "tier": 2,
+      "semanticField": "movement",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "scurried",
+        "skipped"
+      ],
+      "antonyms": [
+        "trudged",
+        "plodded"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The puppy scampered after the bouncing ball.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "bolted",
+      "headword": "bolted",
+      "partOfSpeech": "verb",
+      "definition": "ran away suddenly and fast",
+      "tier": 2,
+      "semanticField": "movement",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "fled",
+        "darted"
+      ],
+      "antonyms": [
+        "lingered",
+        "ambled"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Startled, the deer bolted into the trees.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "crept",
+      "headword": "crept",
+      "partOfSpeech": "verb",
+      "definition": "moved slowly and quietly",
+      "tier": 2,
+      "semanticField": "movement",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "tiptoed",
+        "slunk"
+      ],
+      "antonyms": [
+        "charged",
+        "stormed"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "He crept past the sleeping guard.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "tiptoed",
+      "headword": "tiptoed",
+      "partOfSpeech": "verb",
+      "definition": "walked quietly on the toes",
+      "tier": 2,
+      "semanticField": "movement",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "crept",
+        "sneaked"
+      ],
+      "antonyms": [
+        "stamped",
+        "stomped"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "She tiptoed downstairs so as not to wake anyone.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "staggered",
+      "headword": "staggered",
+      "partOfSpeech": "verb",
+      "definition": "walked unsteadily, almost falling",
+      "tier": 2,
+      "semanticField": "movement",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "lurched",
+        "reeled"
+      ],
+      "antonyms": [
+        "strode",
+        "glided"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Dizzy from the heat, he staggered to a bench.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "stumbled",
+      "headword": "stumbled",
+      "partOfSpeech": "verb",
+      "definition": "tripped and almost fell while moving",
+      "tier": 2,
+      "semanticField": "movement",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "tripped",
+        "faltered"
+      ],
+      "antonyms": [
+        "glided",
+        "strode"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "She stumbled over the loose paving stone.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "generous",
+      "headword": "generous",
+      "partOfSpeech": "adjective",
+      "definition": "willing to give freely",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "giving",
+        "openhanded"
+      ],
+      "antonyms": [
+        "stingy",
+        "selfish"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "It was generous of her to share her last sandwich.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "courageous",
+      "headword": "courageous",
+      "partOfSpeech": "adjective",
+      "definition": "brave in the face of danger",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "valiant",
+        "fearless"
+      ],
+      "antonyms": [
+        "cowardly",
+        "timid"
+      ],
+      "morphology": {
+        "root": "cour",
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": "cor-heart"
+      },
+      "exampleSentence": "A courageous firefighter rushed into the blaze.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "honest",
+      "headword": "honest",
+      "partOfSpeech": "adjective",
+      "definition": "truthful and sincere",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "truthful",
+        "sincere"
+      ],
+      "antonyms": [
+        "deceitful",
+        "dishonest"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "She gave an honest answer even though it was hard.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "loyal",
+      "headword": "loyal",
+      "partOfSpeech": "adjective",
+      "definition": "faithful and dependable",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "faithful",
+        "devoted"
+      ],
+      "antonyms": [
+        "treacherous",
+        "disloyal"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "A loyal friend stood by him through everything.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "modest",
+      "headword": "modest",
+      "partOfSpeech": "adjective",
+      "definition": "not boastful about oneself",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "humble",
+        "unassuming"
+      ],
+      "antonyms": [
+        "arrogant",
+        "boastful"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Despite winning, he remained modest about his talent.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "humble",
+      "headword": "humble",
+      "partOfSpeech": "adjective",
+      "definition": "having a modest view of oneself",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "modest",
+        "unpretentious"
+      ],
+      "antonyms": [
+        "arrogant",
+        "proud"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The humble champion thanked everyone but herself.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "patient",
+      "headword": "patient",
+      "partOfSpeech": "adjective",
+      "definition": "able to wait calmly without complaint",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "tolerant",
+        "composed"
+      ],
+      "antonyms": [
+        "impatient",
+        "restless"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The patient teacher explained it a third time.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "gentle",
+      "headword": "gentle",
+      "partOfSpeech": "adjective",
+      "definition": "kind, mild and careful",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "tender",
+        "mild"
+      ],
+      "antonyms": [
+        "harsh",
+        "rough"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "With a gentle touch she calmed the frightened bird.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "considerate",
+      "headword": "considerate",
+      "partOfSpeech": "adjective",
+      "definition": "thoughtful about others' feelings",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "thoughtful",
+        "caring"
+      ],
+      "antonyms": [
+        "thoughtless",
+        "selfish"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "It was considerate of him to keep the noise down.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "determined",
+      "headword": "determined",
+      "partOfSpeech": "adjective",
+      "definition": "firmly decided to do something",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "resolute",
+        "steadfast"
+      ],
+      "antonyms": [
+        "irresolute",
+        "wavering"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "She was determined to finish the race.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "curious",
+      "headword": "curious",
+      "partOfSpeech": "adjective",
+      "definition": "eager to learn or know",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "inquisitive",
+        "intrigued"
+      ],
+      "antonyms": [
+        "indifferent",
+        "uninterested"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The curious child asked question after question.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "diligent",
+      "headword": "diligent",
+      "partOfSpeech": "adjective",
+      "definition": "hardworking and careful",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "industrious",
+        "conscientious"
+      ],
+      "antonyms": [
+        "lazy",
+        "careless"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "A diligent pupil, she checked every answer twice.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "resourceful",
+      "headword": "resourceful",
+      "partOfSpeech": "adjective",
+      "definition": "clever at solving problems",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "inventive",
+        "capable"
+      ],
+      "antonyms": [
+        "helpless",
+        "inept"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The resourceful campers built a shelter from branches.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "compassionate",
+      "headword": "compassionate",
+      "partOfSpeech": "adjective",
+      "definition": "feeling concern for others' suffering",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "caring",
+        "sympathetic"
+      ],
+      "antonyms": [
+        "callous",
+        "heartless"
+      ],
+      "morphology": {
+        "root": "pass",
+        "prefix": "com",
+        "suffix": "ate",
+        "rootFamilyId": "pass-feel"
+      },
+      "exampleSentence": "A compassionate nurse comforted the frightened child.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "arrogant",
+      "headword": "arrogant",
+      "partOfSpeech": "adjective",
+      "definition": "proud in an unpleasant, superior way",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "haughty",
+        "conceited"
+      ],
+      "antonyms": [
+        "humble",
+        "modest"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "His arrogant boasting annoyed the whole team.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "selfish",
+      "headword": "selfish",
+      "partOfSpeech": "adjective",
+      "definition": "caring only about oneself",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "self-centred",
+        "greedy"
+      ],
+      "antonyms": [
+        "generous",
+        "selfless"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "It was selfish of him to take the last seat.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "timid",
+      "headword": "timid",
+      "partOfSpeech": "adjective",
+      "definition": "easily frightened; lacking courage",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "shy",
+        "fearful"
+      ],
+      "antonyms": [
+        "bold",
+        "confident"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The timid kitten hid behind the curtain.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "stubborn",
+      "headword": "stubborn",
+      "partOfSpeech": "adjective",
+      "definition": "refusing to change one's mind",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "obstinate",
+        "headstrong"
+      ],
+      "antonyms": [
+        "flexible",
+        "yielding"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The stubborn mule refused to move an inch.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "spiteful",
+      "headword": "spiteful",
+      "partOfSpeech": "adjective",
+      "definition": "wanting to hurt or upset others",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "malicious",
+        "vindictive"
+      ],
+      "antonyms": [
+        "kind",
+        "gracious"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "A spiteful remark left her in tears.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "cruel",
+      "headword": "cruel",
+      "partOfSpeech": "adjective",
+      "definition": "deliberately causing pain",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "heartless",
+        "brutal"
+      ],
+      "antonyms": [
+        "kind",
+        "merciful"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "It was cruel to leave the dog out in the storm.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "deceitful",
+      "headword": "deceitful",
+      "partOfSpeech": "adjective",
+      "definition": "behaving dishonestly to mislead",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "dishonest",
+        "sly"
+      ],
+      "antonyms": [
+        "honest",
+        "truthful"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "His deceitful smile hid a dishonest plan.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "cowardly",
+      "headword": "cowardly",
+      "partOfSpeech": "adjective",
+      "definition": "lacking courage; easily scared",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "fearful",
+        "spineless"
+      ],
+      "antonyms": [
+        "brave",
+        "valiant"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "It was cowardly to run and leave his friend behind.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "boastful",
+      "headword": "boastful",
+      "partOfSpeech": "adjective",
+      "definition": "proudly bragging about oneself",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "bragging",
+        "vain"
+      ],
+      "antonyms": [
+        "modest",
+        "humble"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "His boastful stories grew taller each time.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "greedy",
+      "headword": "greedy",
+      "partOfSpeech": "adjective",
+      "definition": "wanting far more than is fair",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "grasping",
+        "insatiable"
+      ],
+      "antonyms": [
+        "generous",
+        "content"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The greedy gull snatched every last chip.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "jealous",
+      "headword": "jealous",
+      "partOfSpeech": "adjective",
+      "definition": "resentful of what others have",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "envious",
+        "resentful"
+      ],
+      "antonyms": [
+        "content",
+        "gracious"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "She felt jealous of her cousin's new bicycle.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "sly",
+      "headword": "sly",
+      "partOfSpeech": "adjective",
+      "definition": "cunning and secretive",
+      "tier": 2,
+      "semanticField": "character",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "cunning",
+        "crafty"
+      ],
+      "antonyms": [
+        "honest",
+        "straightforward"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "With a sly grin he hid the missing key.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "simile",
+      "headword": "simile",
+      "partOfSpeech": "noun",
+      "definition": "a comparison using 'like' or 'as'",
+      "tier": 2,
+      "semanticField": "imagery",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "comparison"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "\"As brave as a lion\" is a simile.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": "simile",
+      "senses": null
+    },
+    {
+      "id": "metaphor",
+      "headword": "metaphor",
+      "partOfSpeech": "noun",
+      "definition": "describing one thing as if it is another",
+      "tier": 2,
+      "semanticField": "imagery",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "comparison"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "\"The classroom was a zoo\" is a metaphor.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": "metaphor",
+      "senses": null
+    },
+    {
+      "id": "personification",
+      "headword": "personification",
+      "partOfSpeech": "noun",
+      "definition": "giving human qualities to non-human things",
+      "tier": 2,
+      "semanticField": "imagery",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "\"The wind howled angrily\" personifies the wind.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": "personification",
+      "senses": null
+    },
+    {
+      "id": "alliteration",
+      "headword": "alliteration",
+      "partOfSpeech": "noun",
+      "definition": "repeating the same starting sound nearby",
+      "tier": 2,
+      "semanticField": "imagery",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "\"Slippery silver salmon\" uses alliteration.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": "alliteration",
+      "senses": null
+    },
+    {
+      "id": "onomatopoeia",
+      "headword": "onomatopoeia",
+      "partOfSpeech": "noun",
+      "definition": "a word that imitates a sound",
+      "tier": 2,
+      "semanticField": "imagery",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "\"Buzz\" and \"crash\" are onomatopoeia.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": "onomatopoeia",
+      "senses": null
+    },
+    {
+      "id": "hyperbole",
+      "headword": "hyperbole",
+      "partOfSpeech": "noun",
+      "definition": "deliberate, obvious exaggeration",
+      "tier": 2,
+      "semanticField": "imagery",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "exaggeration",
+        "overstatement"
+      ],
+      "antonyms": [
+        "understatement"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "\"I've told you a million times\" is hyperbole.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": "hyperbole",
+      "senses": null
+    },
+    {
+      "id": "idiom",
+      "headword": "idiom",
+      "partOfSpeech": "noun",
+      "definition": "a phrase whose meaning isn't literal",
+      "tier": 2,
+      "semanticField": "imagery",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "expression",
+        "saying"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "\"It's raining cats and dogs\" is an idiom.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": "idiom",
+      "senses": null
+    },
+    {
+      "id": "repetition",
+      "headword": "repetition",
+      "partOfSpeech": "noun",
+      "definition": "repeating words or phrases for effect",
+      "tier": 2,
+      "semanticField": "imagery",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "\"Never, never, never give up\" uses repetition.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": "repetition",
+      "senses": null
+    },
+    {
+      "id": "imagery",
+      "headword": "imagery",
+      "partOfSpeech": "noun",
+      "definition": "language that creates vivid pictures",
+      "tier": 2,
+      "semanticField": "imagery",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "description",
+        "word-picture"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Strong imagery made the forest seem alive.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": "imagery",
+      "senses": null
+    },
+    {
+      "id": "symbolism",
+      "headword": "symbolism",
+      "partOfSpeech": "noun",
+      "definition": "using something to stand for an idea",
+      "tier": 2,
+      "semanticField": "imagery",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "symbol"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The wilting rose is symbolism for fading hope.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": "symbolism",
+      "senses": null
+    },
+    {
+      "id": "oxymoron",
+      "headword": "oxymoron",
+      "partOfSpeech": "noun",
+      "definition": "two opposite words placed together",
+      "tier": 2,
+      "semanticField": "imagery",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "contradiction"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "\"Deafening silence\" is an oxymoron.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": "oxymoron",
+      "senses": null
+    },
+    {
+      "id": "pun",
+      "headword": "pun",
+      "partOfSpeech": "noun",
+      "definition": "a joke playing on words' meanings",
+      "tier": 2,
+      "semanticField": "imagery",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "wordplay"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "\"Time flies like an arrow\" hides a playful pun.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": "pun",
+      "senses": null
+    },
+    {
+      "id": "rhyme",
+      "headword": "rhyme",
+      "partOfSpeech": "noun",
+      "definition": "matching end sounds in words",
+      "tier": 2,
+      "semanticField": "imagery",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "\"Cat\" and \"hat\" rhyme.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": "rhyme",
+      "senses": null
+    },
+    {
+      "id": "rhythm",
+      "headword": "rhythm",
+      "partOfSpeech": "noun",
+      "definition": "the beat or pattern of sounds",
+      "tier": 2,
+      "semanticField": "imagery",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "beat",
+        "cadence"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The poem's steady rhythm felt like marching feet.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": "rhythm",
+      "senses": null
+    },
+    {
+      "id": "gleaming",
+      "headword": "gleaming",
+      "partOfSpeech": "adjective",
+      "definition": "shining brightly with reflected light",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "glistening",
+        "glinting"
+      ],
+      "antonyms": [
+        "dull",
+        "dim"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The knight's gleaming armour caught the morning light.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "glistening",
+      "headword": "glistening",
+      "partOfSpeech": "adjective",
+      "definition": "sparkling with wetness or light",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "shimmering",
+        "glittering"
+      ],
+      "antonyms": [
+        "dull",
+        "matte"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Dew lay glistening on the spider's web.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "dazzling",
+      "headword": "dazzling",
+      "partOfSpeech": "adjective",
+      "definition": "so bright it almost blinds",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "blinding",
+        "radiant"
+      ],
+      "antonyms": [
+        "murky",
+        "faint"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "A dazzling firework lit up the night sky.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "vivid",
+      "headword": "vivid",
+      "partOfSpeech": "adjective",
+      "definition": "strikingly bright and clear",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "vibrant",
+        "brilliant"
+      ],
+      "antonyms": [
+        "drab",
+        "faded"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "She painted the sunset in vivid oranges and pinks.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "radiant",
+      "headword": "radiant",
+      "partOfSpeech": "adjective",
+      "definition": "glowing brightly and warmly",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "luminous",
+        "beaming"
+      ],
+      "antonyms": [
+        "dim",
+        "dull"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Her radiant smile lit up the room.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "murky",
+      "headword": "murky",
+      "partOfSpeech": "adjective",
+      "definition": "dark, dim and hard to see through",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "gloomy",
+        "cloudy"
+      ],
+      "antonyms": [
+        "clear",
+        "bright"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "They could not see the bottom of the murky pond.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "drab",
+      "headword": "drab",
+      "partOfSpeech": "adjective",
+      "definition": "dull and lacking colour",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "dreary",
+        "colourless"
+      ],
+      "antonyms": [
+        "vivid",
+        "bright"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The drab grey walls made the office feel sad.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "deafening",
+      "headword": "deafening",
+      "partOfSpeech": "adjective",
+      "definition": "extremely loud",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "thunderous",
+        "booming"
+      ],
+      "antonyms": [
+        "faint",
+        "hushed"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The deafening thunder shook the windows.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "shrill",
+      "headword": "shrill",
+      "partOfSpeech": "adjective",
+      "definition": "high-pitched and piercing",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "piercing",
+        "screeching"
+      ],
+      "antonyms": [
+        "mellow",
+        "soft"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "A shrill whistle pierced the quiet morning.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "melodious",
+      "headword": "melodious",
+      "partOfSpeech": "adjective",
+      "definition": "pleasant and tuneful to hear",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "tuneful",
+        "harmonious"
+      ],
+      "antonyms": [
+        "discordant",
+        "harsh"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The melodious song of the blackbird filled the garden.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "hushed",
+      "headword": "hushed",
+      "partOfSpeech": "adjective",
+      "definition": "very quiet and still",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "muted",
+        "subdued"
+      ],
+      "antonyms": [
+        "deafening",
+        "raucous"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The library fell into a hushed silence.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "faint",
+      "headword": "faint",
+      "partOfSpeech": "adjective",
+      "definition": "weak and barely noticeable",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "feeble",
+        "slight"
+      ],
+      "antonyms": [
+        "loud",
+        "strong"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "A faint smell of smoke drifted on the breeze.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "thunderous",
+      "headword": "thunderous",
+      "partOfSpeech": "adjective",
+      "definition": "very loud, like thunder",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "booming",
+        "roaring"
+      ],
+      "antonyms": [
+        "faint",
+        "hushed"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Thunderous applause filled the great hall.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "coarse",
+      "headword": "coarse",
+      "partOfSpeech": "adjective",
+      "definition": "rough to the touch",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "rough",
+        "scratchy"
+      ],
+      "antonyms": [
+        "smooth",
+        "silky"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The coarse rope scratched his palms.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "rough or loose in texture",
+          "synonyms": [
+            "rough",
+            "scratchy"
+          ],
+          "antonyms": [
+            "smooth",
+            "fine"
+          ],
+          "exampleSentence": "The coarse rope scratched his palms.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "rude, crude or vulgar",
+          "synonyms": [
+            "crude",
+            "uncouth"
+          ],
+          "antonyms": [
+            "polite",
+            "refined"
+          ],
+          "exampleSentence": "His coarse manners shocked the dinner guests.",
+          "connotation": "negative"
+        }
+      ]
+    },
+    {
+      "id": "silky",
+      "headword": "silky",
+      "partOfSpeech": "adjective",
+      "definition": "smooth and soft like silk",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "smooth",
+        "sleek"
+      ],
+      "antonyms": [
+        "coarse",
+        "rough"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The horse's silky mane gleamed in the sun.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "clammy",
+      "headword": "clammy",
+      "partOfSpeech": "adjective",
+      "definition": "unpleasantly damp and cold",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "sticky",
+        "moist"
+      ],
+      "antonyms": [
+        "dry",
+        "warm"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Her clammy hands trembled before the test.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "velvety",
+      "headword": "velvety",
+      "partOfSpeech": "adjective",
+      "definition": "soft and smooth like velvet",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "plush",
+        "downy"
+      ],
+      "antonyms": [
+        "coarse",
+        "rough"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The kitten's velvety fur was soft to stroke.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "brittle",
+      "headword": "brittle",
+      "partOfSpeech": "adjective",
+      "definition": "hard but easily broken",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "fragile",
+        "crumbly"
+      ],
+      "antonyms": [
+        "flexible",
+        "tough"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The brittle autumn leaves crunched underfoot.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "jagged",
+      "headword": "jagged",
+      "partOfSpeech": "adjective",
+      "definition": "sharp and uneven",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "serrated",
+        "ragged"
+      ],
+      "antonyms": [
+        "smooth",
+        "even"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Jagged rocks lined the foot of the cliff.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "fragrant",
+      "headword": "fragrant",
+      "partOfSpeech": "adjective",
+      "definition": "having a sweet, pleasant smell",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "scented",
+        "aromatic"
+      ],
+      "antonyms": [
+        "pungent",
+        "foul"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The fragrant roses scented the whole hallway.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "pungent",
+      "headword": "pungent",
+      "partOfSpeech": "adjective",
+      "definition": "sharply and strongly smelling",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "acrid",
+        "sharp"
+      ],
+      "antonyms": [
+        "bland",
+        "odourless"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "A pungent smell of onions filled the kitchen.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "musty",
+      "headword": "musty",
+      "partOfSpeech": "adjective",
+      "definition": "smelling stale and damp",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "stale",
+        "mouldy"
+      ],
+      "antonyms": [
+        "fresh",
+        "fragrant"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The attic had a musty smell of old books.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "savoury",
+      "headword": "savoury",
+      "partOfSpeech": "adjective",
+      "definition": "pleasantly salty or full in taste",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "flavourful",
+        "tasty"
+      ],
+      "antonyms": [
+        "bland",
+        "insipid"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The savoury pie smelled wonderful from the oven.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "tangy",
+      "headword": "tangy",
+      "partOfSpeech": "adjective",
+      "definition": "sharp and pleasantly sour in taste",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "zesty",
+        "sharp"
+      ],
+      "antonyms": [
+        "bland",
+        "mild"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The lemonade had a refreshing, tangy taste.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "bitter",
+      "headword": "bitter",
+      "partOfSpeech": "adjective",
+      "definition": "sharp and unpleasant in taste",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "sour",
+        "acrid"
+      ],
+      "antonyms": [
+        "sweet",
+        "sugary"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The medicine left a bitter taste on her tongue.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "bland",
+      "headword": "bland",
+      "partOfSpeech": "adjective",
+      "definition": "dull and lacking flavour",
+      "tier": 2,
+      "semanticField": "sensory",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "tasteless",
+        "insipid"
+      ],
+      "antonyms": [
+        "tasty",
+        "flavourful"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Without salt the soup tasted bland.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "sombre",
+      "headword": "sombre",
+      "partOfSpeech": "adjective",
+      "definition": "dark, gloomy and serious in mood",
+      "tier": 2,
+      "semanticField": "setting",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "solemn",
+        "grave"
+      ],
+      "antonyms": [
+        "cheerful",
+        "lively"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "A sombre mood hung over the empty church.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "foreboding",
+      "headword": "foreboding",
+      "partOfSpeech": "adjective",
+      "definition": "suggesting something bad will happen",
+      "tier": 2,
+      "semanticField": "setting",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "ominous",
+        "menacing"
+      ],
+      "antonyms": [
+        "reassuring",
+        "hopeful"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Dark clouds gathered with a sense of foreboding.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "eerie",
+      "headword": "eerie",
+      "partOfSpeech": "adjective",
+      "definition": "strange and frightening",
+      "tier": 2,
+      "semanticField": "setting",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "uncanny",
+        "sinister"
+      ],
+      "antonyms": [
+        "comforting",
+        "ordinary"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "An eerie glow flickered in the abandoned tower.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "oppressive",
+      "headword": "oppressive",
+      "partOfSpeech": "adjective",
+      "definition": "heavy and hard to bear",
+      "tier": 2,
+      "semanticField": "setting",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "stifling",
+        "suffocating"
+      ],
+      "antonyms": [
+        "airy",
+        "liberating"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The oppressive heat made every step exhausting.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "bleak",
+      "headword": "bleak",
+      "partOfSpeech": "adjective",
+      "definition": "bare, cold and cheerless",
+      "tier": 2,
+      "semanticField": "setting",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "barren",
+        "desolate"
+      ],
+      "antonyms": [
+        "lush",
+        "inviting"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The bleak moor stretched grey and empty for miles.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "desolate",
+      "headword": "desolate",
+      "partOfSpeech": "adjective",
+      "definition": "empty, lonely and abandoned",
+      "tier": 2,
+      "semanticField": "setting",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "barren",
+        "forsaken"
+      ],
+      "antonyms": [
+        "bustling",
+        "thriving"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Only the wind moved across the desolate plain.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "idyllic",
+      "headword": "idyllic",
+      "partOfSpeech": "adjective",
+      "definition": "peaceful and perfect",
+      "tier": 2,
+      "semanticField": "setting",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "picturesque",
+        "blissful"
+      ],
+      "antonyms": [
+        "bleak",
+        "dismal"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "They picnicked in an idyllic meadow by the stream.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "bustling",
+      "headword": "bustling",
+      "partOfSpeech": "adjective",
+      "definition": "full of busy, lively activity",
+      "tier": 2,
+      "semanticField": "setting",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "lively",
+        "teeming"
+      ],
+      "antonyms": [
+        "deserted",
+        "still"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The bustling market was alive with colour and noise.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "dilapidated",
+      "headword": "dilapidated",
+      "partOfSpeech": "adjective",
+      "definition": "run-down and falling apart",
+      "tier": 2,
+      "semanticField": "setting",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "ramshackle",
+        "decaying"
+      ],
+      "antonyms": [
+        "pristine",
+        "restored"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "They explored the dilapidated old farmhouse.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "tranquil",
+      "headword": "tranquil",
+      "partOfSpeech": "adjective",
+      "definition": "calm, peaceful and quiet",
+      "tier": 2,
+      "semanticField": "setting",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "serene",
+        "placid"
+      ],
+      "antonyms": [
+        "chaotic",
+        "turbulent"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The tranquil lake mirrored the evening sky.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "dreary",
+      "headword": "dreary",
+      "partOfSpeech": "adjective",
+      "definition": "dull, bleak and depressing",
+      "tier": 2,
+      "semanticField": "setting",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "dismal",
+        "gloomy"
+      ],
+      "antonyms": [
+        "bright",
+        "cheerful"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "It was a dreary, grey afternoon of endless rain.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "picturesque",
+      "headword": "picturesque",
+      "partOfSpeech": "adjective",
+      "definition": "charmingly pretty, like a picture",
+      "tier": 2,
+      "semanticField": "setting",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "scenic",
+        "quaint"
+      ],
+      "antonyms": [
+        "ugly",
+        "drab"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The picturesque village nestled among green hills.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "ramshackle",
+      "headword": "ramshackle",
+      "partOfSpeech": "adjective",
+      "definition": "badly built and likely to collapse",
+      "tier": 2,
+      "semanticField": "setting",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "rickety",
+        "dilapidated"
+      ],
+      "antonyms": [
+        "sturdy",
+        "solid"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "A ramshackle hut leaned against the hillside.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "sprawling",
+      "headword": "sprawling",
+      "partOfSpeech": "adjective",
+      "definition": "spreading out widely and untidily",
+      "tier": 2,
+      "semanticField": "setting",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "expansive",
+        "rambling"
+      ],
+      "antonyms": [
+        "compact",
+        "tidy"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The sprawling city stretched to the horizon.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "secluded",
+      "headword": "secluded",
+      "partOfSpeech": "adjective",
+      "definition": "quiet, private and hidden away",
+      "tier": 2,
+      "semanticField": "setting",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "isolated",
+        "tucked-away"
+      ],
+      "antonyms": [
+        "exposed",
+        "public"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "They found a secluded cove behind the rocks.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "menacing",
+      "headword": "menacing",
+      "partOfSpeech": "adjective",
+      "definition": "threatening and dangerous",
+      "tier": 2,
+      "semanticField": "setting",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "threatening",
+        "sinister"
+      ],
+      "antonyms": [
+        "harmless",
+        "friendly"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "A menacing shadow loomed across the alley.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "ominous",
+      "headword": "ominous",
+      "partOfSpeech": "adjective",
+      "definition": "giving a feeling that trouble is coming",
+      "tier": 2,
+      "semanticField": "setting",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "foreboding",
+        "threatening"
+      ],
+      "antonyms": [
+        "promising",
+        "reassuring"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "An ominous silence settled before the storm.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "majestic",
+      "headword": "majestic",
+      "partOfSpeech": "adjective",
+      "definition": "grand, dignified and impressive",
+      "tier": 2,
+      "semanticField": "setting",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "grand",
+        "stately"
+      ],
+      "antonyms": [
+        "humble",
+        "modest"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The majestic mountains towered above the valley.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "quaint",
+      "headword": "quaint",
+      "partOfSpeech": "adjective",
+      "definition": "attractively old-fashioned",
+      "tier": 2,
+      "semanticField": "setting",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "charming",
+        "picturesque"
+      ],
+      "antonyms": [
+        "modern",
+        "ordinary"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The quaint little shop sold handmade sweets.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "derelict",
+      "headword": "derelict",
+      "partOfSpeech": "adjective",
+      "definition": "abandoned and in ruins",
+      "tier": 2,
+      "semanticField": "setting",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "deserted",
+        "dilapidated"
+      ],
+      "antonyms": [
+        "maintained",
+        "inhabited"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Ivy crept over the derelict railway station.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "shadowy",
+      "headword": "shadowy",
+      "partOfSpeech": "adjective",
+      "definition": "full of shadows; dim and unclear",
+      "tier": 2,
+      "semanticField": "setting",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "dim",
+        "murky"
+      ],
+      "antonyms": [
+        "bright",
+        "sunlit"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "A shadowy figure waited at the end of the lane.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "cavernous",
+      "headword": "cavernous",
+      "partOfSpeech": "adjective",
+      "definition": "like a cavern; vast, deep and echoing",
+      "tier": 2,
+      "semanticField": "setting",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "vast",
+        "yawning"
+      ],
+      "antonyms": [
+        "cramped",
+        "tiny"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Their footsteps echoed in the cavernous hall.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "furthermore",
+      "headword": "furthermore",
+      "partOfSpeech": "adverb",
+      "definition": "in addition to what has been said",
+      "tier": 2,
+      "semanticField": "connective",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "moreover",
+        "additionally"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The plan is costly; furthermore, it may not work.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "moreover",
+      "headword": "moreover",
+      "partOfSpeech": "adverb",
+      "definition": "as a further, important point",
+      "tier": 2,
+      "semanticField": "connective",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "furthermore",
+        "besides"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "She is talented; moreover, she works tirelessly.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "consequently",
+      "headword": "consequently",
+      "partOfSpeech": "adverb",
+      "definition": "as a result",
+      "tier": 2,
+      "semanticField": "connective",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "therefore",
+        "accordingly"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "He missed the bus and consequently arrived late.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "therefore",
+      "headword": "therefore",
+      "partOfSpeech": "adverb",
+      "definition": "for that reason",
+      "tier": 2,
+      "semanticField": "connective",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "thus",
+        "hence"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The bridge was closed; therefore, we turned back.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "however",
+      "headword": "however",
+      "partOfSpeech": "adverb",
+      "definition": "despite that; on the other hand",
+      "tier": 2,
+      "semanticField": "connective",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "nevertheless",
+        "yet"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "It was raining; however, they played on.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "nevertheless",
+      "headword": "nevertheless",
+      "partOfSpeech": "adverb",
+      "definition": "in spite of that",
+      "tier": 2,
+      "semanticField": "connective",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "nonetheless",
+        "however"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The task was hard; nevertheless, she finished it.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "nonetheless",
+      "headword": "nonetheless",
+      "partOfSpeech": "adverb",
+      "definition": "despite what has just been said",
+      "tier": 2,
+      "semanticField": "connective",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "nevertheless",
+        "however"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "He was tired; nonetheless, he kept walking.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "conversely",
+      "headword": "conversely",
+      "partOfSpeech": "adverb",
+      "definition": "in an opposite way",
+      "tier": 2,
+      "semanticField": "connective",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "contrastingly",
+        "oppositely"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Some thrive in cities; conversely, others prefer the countryside.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "subsequently",
+      "headword": "subsequently",
+      "partOfSpeech": "adverb",
+      "definition": "afterwards; following that",
+      "tier": 2,
+      "semanticField": "connective",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "later",
+        "thereafter"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "He apologised and subsequently mended the fence.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "meanwhile",
+      "headword": "meanwhile",
+      "partOfSpeech": "adverb",
+      "definition": "at the same time",
+      "tier": 2,
+      "semanticField": "connective",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "simultaneously",
+        "concurrently"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "She cooked dinner; meanwhile, he set the table.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "additionally",
+      "headword": "additionally",
+      "partOfSpeech": "adverb",
+      "definition": "as an extra point",
+      "tier": 2,
+      "semanticField": "connective",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "also",
+        "besides"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Additionally, the museum is free on Sundays.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "although",
+      "headword": "although",
+      "partOfSpeech": "conjunction",
+      "definition": "in spite of the fact that",
+      "tier": 2,
+      "semanticField": "connective",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "though",
+        "even though"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Although it was late, they kept reading.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "despite",
+      "headword": "despite",
+      "partOfSpeech": "preposition",
+      "definition": "without being affected by",
+      "tier": 2,
+      "semanticField": "connective",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "in spite of",
+        "notwithstanding"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Despite the cold, the garden was full of visitors.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "whereas",
+      "headword": "whereas",
+      "partOfSpeech": "conjunction",
+      "definition": "in contrast to the fact that",
+      "tier": 2,
+      "semanticField": "connective",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "while",
+        "but"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Tom loves maths, whereas his sister prefers art.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "resilience",
+      "headword": "resilience",
+      "partOfSpeech": "noun",
+      "definition": "the ability to recover from difficulty",
+      "tier": 2,
+      "semanticField": "abstractNoun",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "toughness",
+        "grit"
+      ],
+      "antonyms": [
+        "fragility",
+        "weakness"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Her resilience helped her recover from the setback.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "perseverance",
+      "headword": "perseverance",
+      "partOfSpeech": "noun",
+      "definition": "continuing despite difficulty",
+      "tier": 2,
+      "semanticField": "abstractNoun",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "persistence",
+        "determination"
+      ],
+      "antonyms": [
+        "surrender",
+        "idleness"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "With perseverance, he finally learned to swim.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "integrity",
+      "headword": "integrity",
+      "partOfSpeech": "noun",
+      "definition": "being honest and morally upright",
+      "tier": 2,
+      "semanticField": "abstractNoun",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "honesty",
+        "principle"
+      ],
+      "antonyms": [
+        "corruption",
+        "dishonesty"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "A leader of integrity always keeps their promises.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "ambition",
+      "headword": "ambition",
+      "partOfSpeech": "noun",
+      "definition": "a strong desire to achieve something",
+      "tier": 2,
+      "semanticField": "abstractNoun",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "aspiration",
+        "drive"
+      ],
+      "antonyms": [
+        "apathy",
+        "indifference"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Her ambition was to become a marine biologist.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "prejudice",
+      "headword": "prejudice",
+      "partOfSpeech": "noun",
+      "definition": "unfair opinion formed without reason",
+      "tier": 2,
+      "semanticField": "abstractNoun",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "bias",
+        "intolerance"
+      ],
+      "antonyms": [
+        "fairness",
+        "openness"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "We must challenge prejudice wherever we find it.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "compassion",
+      "headword": "compassion",
+      "partOfSpeech": "noun",
+      "definition": "deep sympathy for others' suffering",
+      "tier": 2,
+      "semanticField": "abstractNoun",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "mercy",
+        "kindness"
+      ],
+      "antonyms": [
+        "cruelty",
+        "indifference"
+      ],
+      "morphology": {
+        "root": "pass",
+        "prefix": "com",
+        "suffix": null,
+        "rootFamilyId": "pass-feel"
+      },
+      "exampleSentence": "She showed great compassion to the lost traveller.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "humility",
+      "headword": "humility",
+      "partOfSpeech": "noun",
+      "definition": "a modest view of one's importance",
+      "tier": 2,
+      "semanticField": "abstractNoun",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "modesty",
+        "meekness"
+      ],
+      "antonyms": [
+        "arrogance",
+        "pride"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "He accepted the award with quiet humility.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "nostalgia",
+      "headword": "nostalgia",
+      "partOfSpeech": "noun",
+      "definition": "a fond longing for the past",
+      "tier": 2,
+      "semanticField": "abstractNoun",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "wistfulness",
+        "yearning"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The old song filled her with nostalgia.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "despair",
+      "headword": "despair",
+      "partOfSpeech": "noun",
+      "definition": "complete loss of hope",
+      "tier": 2,
+      "semanticField": "abstractNoun",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "hopelessness",
+        "desolation"
+      ],
+      "antonyms": [
+        "hope",
+        "optimism"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Lost in the fog, they were close to despair.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "courage",
+      "headword": "courage",
+      "partOfSpeech": "noun",
+      "definition": "the ability to face fear or danger",
+      "tier": 2,
+      "semanticField": "abstractNoun",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "bravery",
+        "valour"
+      ],
+      "antonyms": [
+        "cowardice",
+        "timidity"
+      ],
+      "morphology": {
+        "root": "cour",
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": "cor-heart"
+      },
+      "exampleSentence": "It took courage to admit she was wrong.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "loyalty",
+      "headword": "loyalty",
+      "partOfSpeech": "noun",
+      "definition": "faithful support for someone",
+      "tier": 2,
+      "semanticField": "abstractNoun",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "faithfulness",
+        "devotion"
+      ],
+      "antonyms": [
+        "betrayal",
+        "treachery"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "His loyalty to his friends never wavered.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "curiosity",
+      "headword": "curiosity",
+      "partOfSpeech": "noun",
+      "definition": "a strong desire to learn or know",
+      "tier": 2,
+      "semanticField": "abstractNoun",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "inquisitiveness",
+        "interest"
+      ],
+      "antonyms": [
+        "indifference",
+        "apathy"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Curiosity led her to open the dusty old book.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "determination",
+      "headword": "determination",
+      "partOfSpeech": "noun",
+      "definition": "firmness of purpose",
+      "tier": 2,
+      "semanticField": "abstractNoun",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "resolve",
+        "tenacity"
+      ],
+      "antonyms": [
+        "hesitation",
+        "irresolution"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Sheer determination carried him over the finish line.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "generosity",
+      "headword": "generosity",
+      "partOfSpeech": "noun",
+      "definition": "willingness to give freely",
+      "tier": 2,
+      "semanticField": "abstractNoun",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "kindness",
+        "openhandedness"
+      ],
+      "antonyms": [
+        "meanness",
+        "selfishness"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Their generosity fed the whole village.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "jealousy",
+      "headword": "jealousy",
+      "partOfSpeech": "noun",
+      "definition": "resentment of what others have",
+      "tier": 2,
+      "semanticField": "abstractNoun",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "envy",
+        "resentment"
+      ],
+      "antonyms": [
+        "contentment",
+        "goodwill"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Jealousy crept in when her friend won the prize.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "betrayal",
+      "headword": "betrayal",
+      "partOfSpeech": "noun",
+      "definition": "breaking the trust of someone",
+      "tier": 2,
+      "semanticField": "abstractNoun",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "treachery",
+        "disloyalty"
+      ],
+      "antonyms": [
+        "loyalty",
+        "faithfulness"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "He never forgot the betrayal of his closest ally.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "triumph",
+      "headword": "triumph",
+      "partOfSpeech": "noun",
+      "definition": "a great victory or achievement",
+      "tier": 2,
+      "semanticField": "abstractNoun",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "victory",
+        "success"
+      ],
+      "antonyms": [
+        "defeat",
+        "failure"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The rescue was a triumph against the odds.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "sorrow",
+      "headword": "sorrow",
+      "partOfSpeech": "noun",
+      "definition": "deep sadness or grief",
+      "tier": 2,
+      "semanticField": "abstractNoun",
+      "intensityRank": null,
+      "connotation": "negative",
+      "synonyms": [
+        "grief",
+        "misery"
+      ],
+      "antonyms": [
+        "joy",
+        "delight"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "A wave of sorrow swept over the mourners.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "freedom",
+      "headword": "freedom",
+      "partOfSpeech": "noun",
+      "definition": "the state of being free",
+      "tier": 2,
+      "semanticField": "abstractNoun",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "liberty",
+        "independence"
+      ],
+      "antonyms": [
+        "captivity",
+        "oppression"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The freed bird soared, drunk on its new freedom.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "justice",
+      "headword": "justice",
+      "partOfSpeech": "noun",
+      "definition": "fair treatment and what is right",
+      "tier": 2,
+      "semanticField": "abstractNoun",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "fairness",
+        "equity"
+      ],
+      "antonyms": [
+        "injustice",
+        "unfairness"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "They fought for justice for the wronged family.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "wisdom",
+      "headword": "wisdom",
+      "partOfSpeech": "noun",
+      "definition": "good sense gained from experience",
+      "tier": 2,
+      "semanticField": "abstractNoun",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "insight",
+        "sagacity"
+      ],
+      "antonyms": [
+        "foolishness",
+        "folly"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "With age came the wisdom to stay calm.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "patience",
+      "headword": "patience",
+      "partOfSpeech": "noun",
+      "definition": "calm endurance of waiting or trouble",
+      "tier": 2,
+      "semanticField": "abstractNoun",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "tolerance",
+        "forbearance"
+      ],
+      "antonyms": [
+        "impatience",
+        "haste"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "It took patience to untangle the knotted string.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "gratitude",
+      "headword": "gratitude",
+      "partOfSpeech": "noun",
+      "definition": "a feeling of thankfulness",
+      "tier": 2,
+      "semanticField": "abstractNoun",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "thankfulness",
+        "appreciation"
+      ],
+      "antonyms": [
+        "ingratitude",
+        "resentment"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "She wrote a note of gratitude to her teacher.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "kindness",
+      "headword": "kindness",
+      "partOfSpeech": "noun",
+      "definition": "the quality of being friendly and caring",
+      "tier": 2,
+      "semanticField": "abstractNoun",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "compassion",
+        "warmth"
+      ],
+      "antonyms": [
+        "cruelty",
+        "malice"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "A small act of kindness brightened his whole day.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": null
+    },
+    {
+      "id": "flag",
+      "headword": "flag",
+      "partOfSpeech": "noun",
+      "definition": "a piece of cloth used as a symbol or signal",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "banner",
+        "standard"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "They raised the flag at the start of the race.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "a piece of cloth used as a symbol or signal",
+          "synonyms": [
+            "banner",
+            "standard"
+          ],
+          "antonyms": [],
+          "exampleSentence": "They raised the flag at the start of the race.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "to become tired and lose energy",
+          "synonyms": [
+            "wilt",
+            "weaken"
+          ],
+          "antonyms": [
+            "revive",
+            "strengthen"
+          ],
+          "exampleSentence": "By mile ten the runners began to flag.",
+          "connotation": "negative"
+        }
+      ]
+    },
+    {
+      "id": "host",
+      "headword": "host",
+      "partOfSpeech": "noun",
+      "definition": "a person who entertains guests",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "entertainer",
+        "compere"
+      ],
+      "antonyms": [
+        "guest",
+        "visitor"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "As host, she welcomed everyone at the door.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "a person who entertains guests",
+          "synonyms": [
+            "entertainer",
+            "compere"
+          ],
+          "antonyms": [
+            "guest",
+            "visitor"
+          ],
+          "exampleSentence": "As host, she welcomed everyone at the door.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "a very large number of something",
+          "synonyms": [
+            "multitude",
+            "throng"
+          ],
+          "antonyms": [
+            "handful",
+            "few"
+          ],
+          "exampleSentence": "A whole host of problems appeared at once.",
+          "connotation": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "current",
+      "headword": "current",
+      "partOfSpeech": "adjective",
+      "definition": "happening or existing now",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "present",
+        "ongoing"
+      ],
+      "antonyms": [
+        "past",
+        "former"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The current head teacher began last year.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "happening or existing now",
+          "synonyms": [
+            "present",
+            "ongoing"
+          ],
+          "antonyms": [
+            "past",
+            "former"
+          ],
+          "exampleSentence": "The current head teacher began last year.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "a flow of water, air or electricity",
+          "synonyms": [
+            "flow",
+            "stream"
+          ],
+          "antonyms": [],
+          "exampleSentence": "A strong current pulled the boat downstream.",
+          "connotation": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "stage",
+      "headword": "stage",
+      "partOfSpeech": "noun",
+      "definition": "a raised platform for performing",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "platform",
+        "dais"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The actors stepped onto the brightly lit stage.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "a raised platform for performing",
+          "synonyms": [
+            "platform",
+            "dais"
+          ],
+          "antonyms": [],
+          "exampleSentence": "The actors stepped onto the brightly lit stage.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "a step or phase in a process",
+          "synonyms": [
+            "phase",
+            "step"
+          ],
+          "antonyms": [],
+          "exampleSentence": "The caterpillar reached the next stage of its life.",
+          "connotation": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "fine",
+      "headword": "fine",
+      "partOfSpeech": "adjective",
+      "definition": "of very high quality; excellent",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "splendid",
+        "superb"
+      ],
+      "antonyms": [
+        "poor",
+        "shoddy"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "They admired the fine craftsmanship of the clock.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "of very high quality; excellent",
+          "synonyms": [
+            "splendid",
+            "superb"
+          ],
+          "antonyms": [
+            "poor",
+            "shoddy"
+          ],
+          "exampleSentence": "They admired the fine craftsmanship of the clock.",
+          "connotation": "positive"
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "a sum of money paid as a punishment",
+          "synonyms": [
+            "penalty",
+            "charge"
+          ],
+          "antonyms": [],
+          "exampleSentence": "He paid a fine for returning the book late.",
+          "connotation": "negative"
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "very thin or delicate",
+          "synonyms": [
+            "delicate",
+            "slender"
+          ],
+          "antonyms": [
+            "thick",
+            "coarse"
+          ],
+          "exampleSentence": "A fine thread of silk held the locket.",
+          "connotation": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "prone",
+      "headword": "prone",
+      "partOfSpeech": "adjective",
+      "definition": "lying flat, face downwards",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "prostrate",
+        "face-down"
+      ],
+      "antonyms": [
+        "upright",
+        "supine"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "He lay prone on the grass to peer under the shed.",
+      "sourceText": null,
+      "yearBand": 6,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "lying flat, face downwards",
+          "synonyms": [
+            "prostrate",
+            "face-down"
+          ],
+          "antonyms": [
+            "upright",
+            "supine"
+          ],
+          "exampleSentence": "He lay prone on the grass to peer under the shed.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "likely to do or suffer from something",
+          "synonyms": [
+            "liable",
+            "inclined"
+          ],
+          "antonyms": [
+            "unlikely",
+            "resistant"
+          ],
+          "exampleSentence": "She is prone to daydreaming in lessons.",
+          "connotation": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "pedestrian",
+      "headword": "pedestrian",
+      "partOfSpeech": "noun",
+      "definition": "a person who is walking",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "walker",
+        "passer-by"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The pedestrian waited at the crossing.",
+      "sourceText": null,
+      "yearBand": 6,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "a person who is walking",
+          "synonyms": [
+            "walker",
+            "passer-by"
+          ],
+          "antonyms": [],
+          "exampleSentence": "The pedestrian waited at the crossing.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "dull and lacking imagination",
+          "synonyms": [
+            "mundane",
+            "uninspired"
+          ],
+          "antonyms": [
+            "exciting",
+            "original"
+          ],
+          "exampleSentence": "His pedestrian essay listed facts but said nothing new.",
+          "connotation": "negative"
+        }
+      ]
+    },
+    {
+      "id": "conscious",
+      "headword": "conscious",
+      "partOfSpeech": "adjective",
+      "definition": "awake and aware of one's surroundings",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "awake",
+        "aware"
+      ],
+      "antonyms": [
+        "unconscious",
+        "insensible"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "She was still conscious after the fall.",
+      "sourceText": null,
+      "yearBand": 6,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "awake and aware of one's surroundings",
+          "synonyms": [
+            "awake",
+            "aware"
+          ],
+          "antonyms": [
+            "unconscious",
+            "insensible"
+          ],
+          "exampleSentence": "She was still conscious after the fall.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "done on purpose; deliberate",
+          "synonyms": [
+            "deliberate",
+            "intentional"
+          ],
+          "antonyms": [
+            "accidental",
+            "unintentional"
+          ],
+          "exampleSentence": "He made a conscious effort to be kinder.",
+          "connotation": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "novel",
+      "headword": "novel",
+      "partOfSpeech": "noun",
+      "definition": "a long written story; a book",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "story",
+        "fiction"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "She read the whole novel in a weekend.",
+      "sourceText": null,
+      "yearBand": 6,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "a long written story; a book",
+          "synonyms": [
+            "story",
+            "fiction"
+          ],
+          "antonyms": [],
+          "exampleSentence": "She read the whole novel in a weekend.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "new, original and unusual",
+          "synonyms": [
+            "original",
+            "innovative"
+          ],
+          "antonyms": [
+            "familiar",
+            "conventional"
+          ],
+          "exampleSentence": "They came up with a novel solution to the puzzle.",
+          "connotation": "positive"
+        }
+      ]
+    },
+    {
+      "id": "bark",
+      "headword": "bark",
+      "partOfSpeech": "noun",
+      "definition": "the tough outer covering of a tree",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "rind",
+        "casing"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Rough bark protected the ancient oak.",
+      "sourceText": null,
+      "yearBand": 4,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "the tough outer covering of a tree",
+          "synonyms": [
+            "rind",
+            "casing"
+          ],
+          "antonyms": [],
+          "exampleSentence": "Rough bark protected the ancient oak.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "to make the sharp sound a dog makes",
+          "synonyms": [
+            "yap",
+            "woof"
+          ],
+          "antonyms": [],
+          "exampleSentence": "The dog began to bark at the postman.",
+          "connotation": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "spring",
+      "headword": "spring",
+      "partOfSpeech": "noun",
+      "definition": "the season after winter",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "springtime"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Daffodils bloom in early spring.",
+      "sourceText": null,
+      "yearBand": 4,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "the season after winter",
+          "synonyms": [
+            "springtime"
+          ],
+          "antonyms": [],
+          "exampleSentence": "Daffodils bloom in early spring.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "to jump suddenly upwards",
+          "synonyms": [
+            "leap",
+            "bound"
+          ],
+          "antonyms": [],
+          "exampleSentence": "The cat will spring onto the windowsill.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "a coil of metal that bounces back",
+          "synonyms": [
+            "coil"
+          ],
+          "antonyms": [],
+          "exampleSentence": "The spring in the old sofa had worn out.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "a place where water rises from the ground",
+          "synonyms": [
+            "source",
+            "wellspring"
+          ],
+          "antonyms": [],
+          "exampleSentence": "Cold, clear water bubbled from the mountain spring.",
+          "connotation": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "fair",
+      "headword": "fair",
+      "partOfSpeech": "adjective",
+      "definition": "just and reasonable",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "just",
+        "even-handed"
+      ],
+      "antonyms": [
+        "unfair",
+        "biased"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The referee made a fair decision.",
+      "sourceText": null,
+      "yearBand": 4,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "just and reasonable",
+          "synonyms": [
+            "just",
+            "even-handed"
+          ],
+          "antonyms": [
+            "unfair",
+            "biased"
+          ],
+          "exampleSentence": "The referee made a fair decision.",
+          "connotation": "positive"
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "light in colour",
+          "synonyms": [
+            "pale",
+            "blonde"
+          ],
+          "antonyms": [
+            "dark",
+            "swarthy"
+          ],
+          "exampleSentence": "She had fair hair and freckles.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "an outdoor event with rides and stalls",
+          "synonyms": [
+            "funfair",
+            "carnival"
+          ],
+          "antonyms": [],
+          "exampleSentence": "They rode the carousel at the summer fair.",
+          "connotation": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "headword": "light",
+      "partOfSpeech": "noun",
+      "definition": "brightness that lets us see",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "glow",
+        "illumination"
+      ],
+      "antonyms": [
+        "darkness",
+        "shadow"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Sunlight poured light into the room.",
+      "sourceText": null,
+      "yearBand": 3,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "brightness that lets us see",
+          "synonyms": [
+            "glow",
+            "illumination"
+          ],
+          "antonyms": [
+            "darkness",
+            "shadow"
+          ],
+          "exampleSentence": "Sunlight poured light into the room.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "not heavy",
+          "synonyms": [
+            "weightless",
+            "featherlight"
+          ],
+          "antonyms": [
+            "heavy",
+            "weighty"
+          ],
+          "exampleSentence": "The bag was light enough to lift with one hand.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "pale in colour",
+          "synonyms": [
+            "pale",
+            "soft"
+          ],
+          "antonyms": [
+            "dark",
+            "deep"
+          ],
+          "exampleSentence": "She painted the wall a light blue.",
+          "connotation": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "trunk",
+      "headword": "trunk",
+      "partOfSpeech": "noun",
+      "definition": "the thick main stem of a tree",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "stem",
+        "bole"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Ivy wound around the tree trunk.",
+      "sourceText": null,
+      "yearBand": 4,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "the thick main stem of a tree",
+          "synonyms": [
+            "stem",
+            "bole"
+          ],
+          "antonyms": [],
+          "exampleSentence": "Ivy wound around the tree trunk.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "an elephant's long nose",
+          "synonyms": [
+            "proboscis"
+          ],
+          "antonyms": [],
+          "exampleSentence": "The elephant lifted hay with its trunk.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "a large strong box for storage",
+          "synonyms": [
+            "chest",
+            "case"
+          ],
+          "antonyms": [],
+          "exampleSentence": "Old photographs lay inside the dusty trunk.",
+          "connotation": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "bat",
+      "headword": "bat",
+      "partOfSpeech": "noun",
+      "definition": "a small flying mammal active at night",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "flittermouse"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "A bat swooped through the twilight sky.",
+      "sourceText": null,
+      "yearBand": 4,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "a small flying mammal active at night",
+          "synonyms": [
+            "flittermouse"
+          ],
+          "antonyms": [],
+          "exampleSentence": "A bat swooped through the twilight sky.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "a shaped stick used to hit a ball",
+          "synonyms": [
+            "club",
+            "racket"
+          ],
+          "antonyms": [],
+          "exampleSentence": "She gripped the cricket bat and waited.",
+          "connotation": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "wave",
+      "headword": "wave",
+      "partOfSpeech": "noun",
+      "definition": "a raised ridge of water moving on the sea",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "swell",
+        "breaker"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "A huge wave crashed against the rocks.",
+      "sourceText": null,
+      "yearBand": 4,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "a raised ridge of water moving on the sea",
+          "synonyms": [
+            "swell",
+            "breaker"
+          ],
+          "antonyms": [],
+          "exampleSentence": "A huge wave crashed against the rocks.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "to move your hand to and fro in greeting",
+          "synonyms": [
+            "gesture",
+            "signal"
+          ],
+          "antonyms": [],
+          "exampleSentence": "He waved goodbye from the train window.",
+          "connotation": "neutral"
+        }
+      ]
+    }
+  ]
+}

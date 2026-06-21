@@ -1,0 +1,1590 @@
+{
+  "meta": {
+    "name": "Hummingbird Morphology dataset",
+    "version": "1.0",
+    "purpose": "Root/prefix/suffix word-attack skills for 11+ (decode unseen words)",
+    "rootCount": 32,
+    "rootWordCount": 149,
+    "prefixCount": 18,
+    "suffixCount": 16,
+    "notes": "Member words kept within Year 5 reach. rootFamilyId values match the vocabulary corpus where they overlap (e.g. spec-look, port-carry, dict-say, ject-throw, vol-wish via mal/bene)."
+  },
+  "roots": [
+    {
+      "id": "spec-look",
+      "root": "spec / spect",
+      "meaning": "look, see",
+      "origin": "Latin",
+      "childGloss": "to look or watch",
+      "words": [
+        {
+          "word": "inspect",
+          "breakdown": "in (into) + spect (look)",
+          "meaning": "to look closely into something",
+          "yearBand": 5
+        },
+        {
+          "word": "spectator",
+          "breakdown": "spect (look) + ator (person)",
+          "meaning": "a person who looks on / watches",
+          "yearBand": 5
+        },
+        {
+          "word": "spectacles",
+          "breakdown": "spect (look) + cles",
+          "meaning": "glasses you look through",
+          "yearBand": 4
+        },
+        {
+          "word": "inspector",
+          "breakdown": "in (into) + spect (look) + or (person)",
+          "meaning": "someone whose job is to look closely",
+          "yearBand": 5
+        },
+        {
+          "word": "respect",
+          "breakdown": "re (back) + spect (look)",
+          "meaning": "to look up to someone",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "port-carry",
+      "root": "port",
+      "meaning": "carry",
+      "origin": "Latin",
+      "childGloss": "to carry",
+      "words": [
+        {
+          "word": "import",
+          "breakdown": "im (in) + port (carry)",
+          "meaning": "to carry goods into a country",
+          "yearBand": 5
+        },
+        {
+          "word": "export",
+          "breakdown": "ex (out) + port (carry)",
+          "meaning": "to carry goods out to another country",
+          "yearBand": 5
+        },
+        {
+          "word": "transport",
+          "breakdown": "trans (across) + port (carry)",
+          "meaning": "to carry across from place to place",
+          "yearBand": 4
+        },
+        {
+          "word": "portable",
+          "breakdown": "port (carry) + able",
+          "meaning": "able to be carried",
+          "yearBand": 5
+        },
+        {
+          "word": "porter",
+          "breakdown": "port (carry) + er (person)",
+          "meaning": "a person who carries luggage",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "dict-say",
+      "root": "dict",
+      "meaning": "say, speak",
+      "origin": "Latin",
+      "childGloss": "to say or speak",
+      "words": [
+        {
+          "word": "predict",
+          "breakdown": "pre (before) + dict (say)",
+          "meaning": "to say what will happen before it does",
+          "yearBand": 5
+        },
+        {
+          "word": "dictate",
+          "breakdown": "dict (say) + ate",
+          "meaning": "to say words aloud for someone to write",
+          "yearBand": 5
+        },
+        {
+          "word": "dictionary",
+          "breakdown": "dict (say) + ionary",
+          "meaning": "a book that says what words mean",
+          "yearBand": 4
+        },
+        {
+          "word": "contradict",
+          "breakdown": "contra (against) + dict (say)",
+          "meaning": "to say the opposite",
+          "yearBand": 5
+        },
+        {
+          "word": "verdict",
+          "breakdown": "ver (truth) + dict (say)",
+          "meaning": "a decision that says the truth in court",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "scrib-write",
+      "root": "scrib / script",
+      "meaning": "write",
+      "origin": "Latin",
+      "childGloss": "to write",
+      "words": [
+        {
+          "word": "describe",
+          "breakdown": "de (down) + scribe (write)",
+          "meaning": "to write or say what something is like",
+          "yearBand": 4
+        },
+        {
+          "word": "scribble",
+          "breakdown": "scrib (write) + ble",
+          "meaning": "to write quickly and messily",
+          "yearBand": 4
+        },
+        {
+          "word": "script",
+          "breakdown": "script (write)",
+          "meaning": "the written words of a play or film",
+          "yearBand": 5
+        },
+        {
+          "word": "scribe",
+          "breakdown": "scrib (write)",
+          "meaning": "a person who writes things by hand",
+          "yearBand": 5
+        },
+        {
+          "word": "postscript",
+          "breakdown": "post (after) + script (write)",
+          "meaning": "a note written after a letter (P.S.)",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "ject-throw",
+      "root": "ject",
+      "meaning": "throw",
+      "origin": "Latin",
+      "childGloss": "to throw",
+      "words": [
+        {
+          "word": "eject",
+          "breakdown": "e (out) + ject (throw)",
+          "meaning": "to throw or force out",
+          "yearBand": 5
+        },
+        {
+          "word": "inject",
+          "breakdown": "in (into) + ject (throw)",
+          "meaning": "to force liquid into the body",
+          "yearBand": 5
+        },
+        {
+          "word": "reject",
+          "breakdown": "re (back) + ject (throw)",
+          "meaning": "to throw back; to refuse",
+          "yearBand": 5
+        },
+        {
+          "word": "project",
+          "breakdown": "pro (forward) + ject (throw)",
+          "meaning": "to throw an image forward onto a screen",
+          "yearBand": 4
+        },
+        {
+          "word": "subject",
+          "breakdown": "sub (under) + ject (throw)",
+          "meaning": "a topic put under study",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "rupt-break",
+      "root": "rupt",
+      "meaning": "break",
+      "origin": "Latin",
+      "childGloss": "to break",
+      "words": [
+        {
+          "word": "erupt",
+          "breakdown": "e (out) + rupt (break)",
+          "meaning": "to break out suddenly, like a volcano",
+          "yearBand": 5
+        },
+        {
+          "word": "interrupt",
+          "breakdown": "inter (between) + rupt (break)",
+          "meaning": "to break in between someone speaking",
+          "yearBand": 4
+        },
+        {
+          "word": "disrupt",
+          "breakdown": "dis (apart) + rupt (break)",
+          "meaning": "to break up or disturb something",
+          "yearBand": 5
+        },
+        {
+          "word": "rupture",
+          "breakdown": "rupt (break) + ure",
+          "meaning": "a break or burst",
+          "yearBand": 5
+        },
+        {
+          "word": "abrupt",
+          "breakdown": "ab (off) + rupt (break)",
+          "meaning": "sudden, as if broken off",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "tract-pull",
+      "root": "tract",
+      "meaning": "pull, drag",
+      "origin": "Latin",
+      "childGloss": "to pull or drag",
+      "words": [
+        {
+          "word": "tractor",
+          "breakdown": "tract (pull) + or",
+          "meaning": "a machine that pulls heavy loads",
+          "yearBand": 4
+        },
+        {
+          "word": "attract",
+          "breakdown": "at (toward) + tract (pull)",
+          "meaning": "to pull toward you",
+          "yearBand": 5
+        },
+        {
+          "word": "extract",
+          "breakdown": "ex (out) + tract (pull)",
+          "meaning": "to pull out",
+          "yearBand": 5
+        },
+        {
+          "word": "subtract",
+          "breakdown": "sub (away) + tract (pull)",
+          "meaning": "to take away in maths",
+          "yearBand": 4
+        },
+        {
+          "word": "distract",
+          "breakdown": "dis (away) + tract (pull)",
+          "meaning": "to pull someone's attention away",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "struct-build",
+      "root": "struct",
+      "meaning": "build",
+      "origin": "Latin",
+      "childGloss": "to build",
+      "words": [
+        {
+          "word": "construct",
+          "breakdown": "con (together) + struct (build)",
+          "meaning": "to build by putting parts together",
+          "yearBand": 5
+        },
+        {
+          "word": "structure",
+          "breakdown": "struct (build) + ure",
+          "meaning": "something that has been built",
+          "yearBand": 5
+        },
+        {
+          "word": "instruct",
+          "breakdown": "in (into) + struct (build)",
+          "meaning": "to build knowledge into someone; to teach",
+          "yearBand": 5
+        },
+        {
+          "word": "destruction",
+          "breakdown": "de (down) + struct (build) + ion",
+          "meaning": "the act of breaking down what was built",
+          "yearBand": 5
+        },
+        {
+          "word": "reconstruct",
+          "breakdown": "re (again) + con + struct (build)",
+          "meaning": "to build again",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "vis-see",
+      "root": "vis / vid",
+      "meaning": "see",
+      "origin": "Latin",
+      "childGloss": "to see",
+      "words": [
+        {
+          "word": "visible",
+          "breakdown": "vis (see) + ible",
+          "meaning": "able to be seen",
+          "yearBand": 5
+        },
+        {
+          "word": "vision",
+          "breakdown": "vis (see) + ion",
+          "meaning": "the power of seeing",
+          "yearBand": 5
+        },
+        {
+          "word": "visit",
+          "breakdown": "vis (see)",
+          "meaning": "to go and see someone",
+          "yearBand": 4
+        },
+        {
+          "word": "video",
+          "breakdown": "vid (see) + eo",
+          "meaning": "moving pictures you can see",
+          "yearBand": 4
+        },
+        {
+          "word": "supervise",
+          "breakdown": "super (over) + vis (see)",
+          "meaning": "to watch over someone's work",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "aud-hear",
+      "root": "aud",
+      "meaning": "hear",
+      "origin": "Latin",
+      "childGloss": "to hear",
+      "words": [
+        {
+          "word": "audible",
+          "breakdown": "aud (hear) + ible",
+          "meaning": "able to be heard",
+          "yearBand": 5
+        },
+        {
+          "word": "audience",
+          "breakdown": "aud (hear) + ience",
+          "meaning": "people who gather to hear or watch",
+          "yearBand": 4
+        },
+        {
+          "word": "audio",
+          "breakdown": "aud (hear) + io",
+          "meaning": "sound that can be heard",
+          "yearBand": 4
+        },
+        {
+          "word": "auditorium",
+          "breakdown": "aud (hear) + itorium",
+          "meaning": "a hall built for hearing performances",
+          "yearBand": 5
+        },
+        {
+          "word": "audition",
+          "breakdown": "aud (hear) + ition",
+          "meaning": "a tryout where someone is heard",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "ped-foot",
+      "root": "ped",
+      "meaning": "foot",
+      "origin": "Latin",
+      "childGloss": "foot",
+      "words": [
+        {
+          "word": "pedal",
+          "breakdown": "ped (foot) + al",
+          "meaning": "a lever you press with your foot",
+          "yearBand": 4
+        },
+        {
+          "word": "pedestrian",
+          "breakdown": "ped (foot) + estrian",
+          "meaning": "a person travelling on foot",
+          "yearBand": 5
+        },
+        {
+          "word": "centipede",
+          "breakdown": "centi (hundred) + ped (foot)",
+          "meaning": "a creature that seems to have a hundred feet",
+          "yearBand": 5
+        },
+        {
+          "word": "biped",
+          "breakdown": "bi (two) + ped (foot)",
+          "meaning": "an animal that walks on two feet",
+          "yearBand": 5
+        },
+        {
+          "word": "pedestal",
+          "breakdown": "ped (foot) + estal",
+          "meaning": "the foot or base a statue stands on",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "man-hand",
+      "root": "man / manu",
+      "meaning": "hand",
+      "origin": "Latin",
+      "childGloss": "hand",
+      "words": [
+        {
+          "word": "manual",
+          "breakdown": "manu (hand) + al",
+          "meaning": "done by hand; or a handbook",
+          "yearBand": 5
+        },
+        {
+          "word": "manage",
+          "breakdown": "man (hand) + age",
+          "meaning": "to handle or control something",
+          "yearBand": 5
+        },
+        {
+          "word": "manufacture",
+          "breakdown": "manu (hand) + facture (make)",
+          "meaning": "to make goods (originally by hand)",
+          "yearBand": 5
+        },
+        {
+          "word": "manuscript",
+          "breakdown": "manu (hand) + script (write)",
+          "meaning": "a document written by hand",
+          "yearBand": 5
+        },
+        {
+          "word": "manicure",
+          "breakdown": "mani (hand) + cure (care)",
+          "meaning": "care given to the hands and nails",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "terra-earth",
+      "root": "terr",
+      "meaning": "earth, land",
+      "origin": "Latin",
+      "childGloss": "earth or land",
+      "words": [
+        {
+          "word": "terrain",
+          "breakdown": "terr (land)",
+          "meaning": "a stretch of land and its features",
+          "yearBand": 5
+        },
+        {
+          "word": "territory",
+          "breakdown": "terr (land) + itory",
+          "meaning": "an area of land that belongs to someone",
+          "yearBand": 5
+        },
+        {
+          "word": "terrace",
+          "breakdown": "terr (earth) + ace",
+          "meaning": "a flat raised area of ground",
+          "yearBand": 4
+        },
+        {
+          "word": "terrier",
+          "breakdown": "terr (earth) + ier",
+          "meaning": "a dog bred to dig into the earth",
+          "yearBand": 5
+        },
+        {
+          "word": "terrestrial",
+          "breakdown": "terr (earth) + estrial",
+          "meaning": "belonging to the earth / land",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "mal-bad",
+      "root": "mal",
+      "meaning": "bad, evil",
+      "origin": "Latin",
+      "childGloss": "bad or evil",
+      "words": [
+        {
+          "word": "malice",
+          "breakdown": "mal (bad) + ice",
+          "meaning": "a wish to do bad to others",
+          "yearBand": 5
+        },
+        {
+          "word": "malfunction",
+          "breakdown": "mal (bad) + function",
+          "meaning": "to work badly or fail",
+          "yearBand": 5
+        },
+        {
+          "word": "malevolent",
+          "breakdown": "mal (bad) + vol (wish)",
+          "meaning": "wishing harm to others",
+          "yearBand": 5
+        },
+        {
+          "word": "malnutrition",
+          "breakdown": "mal (bad) + nutrition",
+          "meaning": "poor or bad nourishment",
+          "yearBand": 5
+        },
+        {
+          "word": "malformed",
+          "breakdown": "mal (bad) + formed",
+          "meaning": "badly or wrongly shaped",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "bene-good",
+      "root": "bene",
+      "meaning": "good, well",
+      "origin": "Latin",
+      "childGloss": "good or well",
+      "words": [
+        {
+          "word": "benefit",
+          "breakdown": "bene (good) + fit",
+          "meaning": "something that does you good",
+          "yearBand": 4
+        },
+        {
+          "word": "beneficial",
+          "breakdown": "bene (good) + ficial",
+          "meaning": "producing good results",
+          "yearBand": 5
+        },
+        {
+          "word": "benefactor",
+          "breakdown": "bene (good) + factor (doer)",
+          "meaning": "a person who does good by giving help",
+          "yearBand": 5
+        },
+        {
+          "word": "benevolent",
+          "breakdown": "bene (good) + vol (wish)",
+          "meaning": "kind and wishing to do good",
+          "yearBand": 5
+        },
+        {
+          "word": "benign",
+          "breakdown": "bene (good) + ign",
+          "meaning": "gentle and harmless",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "mit-send",
+      "root": "mit / miss",
+      "meaning": "send",
+      "origin": "Latin",
+      "childGloss": "to send",
+      "words": [
+        {
+          "word": "submit",
+          "breakdown": "sub (under) + mit (send)",
+          "meaning": "to send in for someone to consider",
+          "yearBand": 5
+        },
+        {
+          "word": "transmit",
+          "breakdown": "trans (across) + mit (send)",
+          "meaning": "to send across, like a signal",
+          "yearBand": 5
+        },
+        {
+          "word": "mission",
+          "breakdown": "miss (send) + ion",
+          "meaning": "an important task someone is sent to do",
+          "yearBand": 4
+        },
+        {
+          "word": "dismiss",
+          "breakdown": "dis (away) + miss (send)",
+          "meaning": "to send away",
+          "yearBand": 5
+        },
+        {
+          "word": "permit",
+          "breakdown": "per (through) + mit (send)",
+          "meaning": "to let through; to allow",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "fract-break",
+      "root": "fract / frag",
+      "meaning": "break",
+      "origin": "Latin",
+      "childGloss": "to break",
+      "words": [
+        {
+          "word": "fraction",
+          "breakdown": "fract (break) + ion",
+          "meaning": "a part broken off a whole; a number part",
+          "yearBand": 4
+        },
+        {
+          "word": "fracture",
+          "breakdown": "fract (break) + ure",
+          "meaning": "a break, especially in a bone",
+          "yearBand": 5
+        },
+        {
+          "word": "fragment",
+          "breakdown": "frag (break) + ment",
+          "meaning": "a small broken-off piece",
+          "yearBand": 5
+        },
+        {
+          "word": "fragile",
+          "breakdown": "frag (break) + ile",
+          "meaning": "easily broken",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "flex-bend",
+      "root": "flex / flect",
+      "meaning": "bend",
+      "origin": "Latin",
+      "childGloss": "to bend",
+      "words": [
+        {
+          "word": "flexible",
+          "breakdown": "flex (bend) + ible",
+          "meaning": "able to bend without breaking",
+          "yearBand": 5
+        },
+        {
+          "word": "reflect",
+          "breakdown": "re (back) + flect (bend)",
+          "meaning": "to bend light back, as a mirror does",
+          "yearBand": 5
+        },
+        {
+          "word": "reflection",
+          "breakdown": "re (back) + flect (bend) + ion",
+          "meaning": "an image bent back by a mirror",
+          "yearBand": 5
+        },
+        {
+          "word": "flex",
+          "breakdown": "flex (bend)",
+          "meaning": "to bend a joint or muscle",
+          "yearBand": 4
+        }
+      ]
+    },
+    {
+      "id": "bio-life",
+      "root": "bio",
+      "meaning": "life",
+      "origin": "Greek",
+      "childGloss": "life",
+      "words": [
+        {
+          "word": "biology",
+          "breakdown": "bio (life) + logy (study)",
+          "meaning": "the study of living things",
+          "yearBand": 5
+        },
+        {
+          "word": "biography",
+          "breakdown": "bio (life) + graph (write)",
+          "meaning": "the written story of a person's life",
+          "yearBand": 5
+        },
+        {
+          "word": "antibiotic",
+          "breakdown": "anti (against) + bio (life)",
+          "meaning": "a medicine that fights living germs",
+          "yearBand": 5
+        },
+        {
+          "word": "biome",
+          "breakdown": "bio (life) + ome",
+          "meaning": "a large community of living things",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "geo-earth",
+      "root": "geo",
+      "meaning": "earth",
+      "origin": "Greek",
+      "childGloss": "earth",
+      "words": [
+        {
+          "word": "geography",
+          "breakdown": "geo (earth) + graph (write)",
+          "meaning": "the study and description of the earth",
+          "yearBand": 4
+        },
+        {
+          "word": "geology",
+          "breakdown": "geo (earth) + logy (study)",
+          "meaning": "the study of the earth's rocks",
+          "yearBand": 5
+        },
+        {
+          "word": "geometry",
+          "breakdown": "geo (earth) + metry (measure)",
+          "meaning": "the maths of shapes and measuring space",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "graph-write",
+      "root": "graph",
+      "meaning": "write, draw",
+      "origin": "Greek",
+      "childGloss": "to write or draw",
+      "words": [
+        {
+          "word": "autograph",
+          "breakdown": "auto (self) + graph (write)",
+          "meaning": "a person's own signature",
+          "yearBand": 5
+        },
+        {
+          "word": "paragraph",
+          "breakdown": "para (beside) + graph (write)",
+          "meaning": "a block of written sentences",
+          "yearBand": 4
+        },
+        {
+          "word": "photograph",
+          "breakdown": "photo (light) + graph (draw)",
+          "meaning": "a picture drawn by light",
+          "yearBand": 4
+        },
+        {
+          "word": "graph",
+          "breakdown": "graph (draw)",
+          "meaning": "a drawing that shows information",
+          "yearBand": 4
+        },
+        {
+          "word": "biography",
+          "breakdown": "bio (life) + graph (write)",
+          "meaning": "the written story of a life",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "phon-sound",
+      "root": "phon",
+      "meaning": "sound",
+      "origin": "Greek",
+      "childGloss": "sound",
+      "words": [
+        {
+          "word": "telephone",
+          "breakdown": "tele (far) + phon (sound)",
+          "meaning": "a device that sends sound far away",
+          "yearBand": 4
+        },
+        {
+          "word": "microphone",
+          "breakdown": "micro (small) + phon (sound)",
+          "meaning": "a device that picks up small sounds",
+          "yearBand": 5
+        },
+        {
+          "word": "symphony",
+          "breakdown": "sym (together) + phon (sound)",
+          "meaning": "many sounds played together",
+          "yearBand": 5
+        },
+        {
+          "word": "phonics",
+          "breakdown": "phon (sound) + ics",
+          "meaning": "learning the sounds letters make",
+          "yearBand": 4
+        },
+        {
+          "word": "megaphone",
+          "breakdown": "mega (big) + phon (sound)",
+          "meaning": "a cone that makes the voice big and loud",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "tele-far",
+      "root": "tele",
+      "meaning": "far, distant",
+      "origin": "Greek",
+      "childGloss": "far away",
+      "words": [
+        {
+          "word": "telephone",
+          "breakdown": "tele (far) + phon (sound)",
+          "meaning": "sends sound far away",
+          "yearBand": 4
+        },
+        {
+          "word": "television",
+          "breakdown": "tele (far) + vis (see)",
+          "meaning": "sends pictures from far away",
+          "yearBand": 4
+        },
+        {
+          "word": "telescope",
+          "breakdown": "tele (far) + scope (look)",
+          "meaning": "a tool to look at far-away things",
+          "yearBand": 5
+        },
+        {
+          "word": "teleport",
+          "breakdown": "tele (far) + port (carry)",
+          "meaning": "to move instantly to a far place",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "photo-light",
+      "root": "photo",
+      "meaning": "light",
+      "origin": "Greek",
+      "childGloss": "light",
+      "words": [
+        {
+          "word": "photo",
+          "breakdown": "photo (light)",
+          "meaning": "a picture made using light",
+          "yearBand": 4
+        },
+        {
+          "word": "photograph",
+          "breakdown": "photo (light) + graph (draw)",
+          "meaning": "a picture drawn by light",
+          "yearBand": 4
+        },
+        {
+          "word": "photosynthesis",
+          "breakdown": "photo (light) + synthesis",
+          "meaning": "how plants make food using light",
+          "yearBand": 5
+        },
+        {
+          "word": "photographer",
+          "breakdown": "photo (light) + graph + er",
+          "meaning": "a person who takes photos",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "micro-small",
+      "root": "micro",
+      "meaning": "small, tiny",
+      "origin": "Greek",
+      "childGloss": "very small",
+      "words": [
+        {
+          "word": "microscope",
+          "breakdown": "micro (small) + scope (look)",
+          "meaning": "a tool to look at tiny things",
+          "yearBand": 5
+        },
+        {
+          "word": "microphone",
+          "breakdown": "micro (small) + phon (sound)",
+          "meaning": "picks up small sounds",
+          "yearBand": 5
+        },
+        {
+          "word": "microwave",
+          "breakdown": "micro (small) + wave",
+          "meaning": "an oven using small waves",
+          "yearBand": 4
+        },
+        {
+          "word": "microbe",
+          "breakdown": "micro (small) + be (life)",
+          "meaning": "a tiny living thing",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "scope-look",
+      "root": "scope",
+      "meaning": "look, watch",
+      "origin": "Greek",
+      "childGloss": "to look or watch",
+      "words": [
+        {
+          "word": "telescope",
+          "breakdown": "tele (far) + scope (look)",
+          "meaning": "a tool to look at far things",
+          "yearBand": 5
+        },
+        {
+          "word": "microscope",
+          "breakdown": "micro (small) + scope (look)",
+          "meaning": "a tool to look at tiny things",
+          "yearBand": 5
+        },
+        {
+          "word": "periscope",
+          "breakdown": "peri (around) + scope (look)",
+          "meaning": "a tube to look over or around things",
+          "yearBand": 5
+        },
+        {
+          "word": "kaleidoscope",
+          "breakdown": "kaleido (beautiful shapes) + scope (look)",
+          "meaning": "a tube you look down to see patterns",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "therm-heat",
+      "root": "therm",
+      "meaning": "heat",
+      "origin": "Greek",
+      "childGloss": "heat",
+      "words": [
+        {
+          "word": "thermometer",
+          "breakdown": "therm (heat) + meter (measure)",
+          "meaning": "a tool that measures heat",
+          "yearBand": 5
+        },
+        {
+          "word": "thermal",
+          "breakdown": "therm (heat) + al",
+          "meaning": "to do with heat; keeping heat in",
+          "yearBand": 5
+        },
+        {
+          "word": "thermos",
+          "breakdown": "therm (heat)",
+          "meaning": "a flask that keeps drinks hot",
+          "yearBand": 4
+        },
+        {
+          "word": "thermostat",
+          "breakdown": "therm (heat) + stat",
+          "meaning": "a device that controls heat",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "meter-measure",
+      "root": "meter / metre",
+      "meaning": "measure",
+      "origin": "Greek",
+      "childGloss": "to measure",
+      "words": [
+        {
+          "word": "thermometer",
+          "breakdown": "therm (heat) + meter (measure)",
+          "meaning": "measures heat",
+          "yearBand": 5
+        },
+        {
+          "word": "centimetre",
+          "breakdown": "centi (hundred) + metre (measure)",
+          "meaning": "a hundredth of a metre",
+          "yearBand": 4
+        },
+        {
+          "word": "diameter",
+          "breakdown": "dia (across) + meter (measure)",
+          "meaning": "the measure across a circle",
+          "yearBand": 5
+        },
+        {
+          "word": "speedometer",
+          "breakdown": "speed + meter (measure)",
+          "meaning": "measures how fast you go",
+          "yearBand": 5
+        },
+        {
+          "word": "perimeter",
+          "breakdown": "peri (around) + meter (measure)",
+          "meaning": "the measure around a shape",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "uni-one",
+      "root": "uni",
+      "meaning": "one",
+      "origin": "Latin",
+      "childGloss": "one",
+      "words": [
+        {
+          "word": "unicycle",
+          "breakdown": "uni (one) + cycle (wheel)",
+          "meaning": "a cycle with one wheel",
+          "yearBand": 4
+        },
+        {
+          "word": "uniform",
+          "breakdown": "uni (one) + form (shape)",
+          "meaning": "one shape of clothing for everyone",
+          "yearBand": 4
+        },
+        {
+          "word": "unite",
+          "breakdown": "uni (one) + te",
+          "meaning": "to join into one",
+          "yearBand": 5
+        },
+        {
+          "word": "unique",
+          "breakdown": "uni (one) + que",
+          "meaning": "one of a kind",
+          "yearBand": 5
+        },
+        {
+          "word": "universe",
+          "breakdown": "uni (one) + verse",
+          "meaning": "everything turned into one whole",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "tri-three",
+      "root": "tri",
+      "meaning": "three",
+      "origin": "Greek / Latin",
+      "childGloss": "three",
+      "words": [
+        {
+          "word": "triangle",
+          "breakdown": "tri (three) + angle",
+          "meaning": "a shape with three angles",
+          "yearBand": 4
+        },
+        {
+          "word": "tricycle",
+          "breakdown": "tri (three) + cycle (wheel)",
+          "meaning": "a cycle with three wheels",
+          "yearBand": 4
+        },
+        {
+          "word": "trio",
+          "breakdown": "tri (three) + o",
+          "meaning": "a group of three",
+          "yearBand": 5
+        },
+        {
+          "word": "triple",
+          "breakdown": "tri (three) + ple",
+          "meaning": "three times as much",
+          "yearBand": 5
+        },
+        {
+          "word": "tripod",
+          "breakdown": "tri (three) + pod (foot)",
+          "meaning": "a stand with three legs",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "cent-hundred",
+      "root": "cent",
+      "meaning": "hundred",
+      "origin": "Latin",
+      "childGloss": "hundred",
+      "words": [
+        {
+          "word": "century",
+          "breakdown": "cent (hundred) + ury",
+          "meaning": "a hundred years",
+          "yearBand": 4
+        },
+        {
+          "word": "centipede",
+          "breakdown": "cent (hundred) + ped (foot)",
+          "meaning": "a creature with many (a 'hundred') feet",
+          "yearBand": 5
+        },
+        {
+          "word": "centimetre",
+          "breakdown": "cent (hundred) + metre",
+          "meaning": "a hundredth of a metre",
+          "yearBand": 4
+        },
+        {
+          "word": "percent",
+          "breakdown": "per (for each) + cent (hundred)",
+          "meaning": "for each hundred",
+          "yearBand": 5
+        },
+        {
+          "word": "centenary",
+          "breakdown": "cent (hundred) + enary",
+          "meaning": "a hundredth anniversary",
+          "yearBand": 5
+        }
+      ]
+    },
+    {
+      "id": "multi-many",
+      "root": "multi",
+      "meaning": "many",
+      "origin": "Latin",
+      "childGloss": "many",
+      "words": [
+        {
+          "word": "multiply",
+          "breakdown": "multi (many) + ply",
+          "meaning": "to increase many times",
+          "yearBand": 4
+        },
+        {
+          "word": "multiple",
+          "breakdown": "multi (many) + ple",
+          "meaning": "having many parts",
+          "yearBand": 5
+        },
+        {
+          "word": "multitude",
+          "breakdown": "multi (many) + tude",
+          "meaning": "a very large number of people or things",
+          "yearBand": 5
+        },
+        {
+          "word": "multicoloured",
+          "breakdown": "multi (many) + coloured",
+          "meaning": "having many colours",
+          "yearBand": 4
+        }
+      ]
+    }
+  ],
+  "prefixes": [
+    {
+      "affix": "un-",
+      "meaning": "not, the opposite of",
+      "childGloss": "not",
+      "examples": [
+        "unhappy",
+        "unkind",
+        "unfair",
+        "undo"
+      ]
+    },
+    {
+      "affix": "dis-",
+      "meaning": "not, apart, away",
+      "childGloss": "not or apart",
+      "examples": [
+        "disagree",
+        "disappear",
+        "dislike",
+        "disconnect"
+      ]
+    },
+    {
+      "affix": "re-",
+      "meaning": "again, back",
+      "childGloss": "again or back",
+      "examples": [
+        "rewrite",
+        "return",
+        "replay",
+        "rebuild"
+      ]
+    },
+    {
+      "affix": "pre-",
+      "meaning": "before",
+      "childGloss": "before",
+      "examples": [
+        "preview",
+        "predict",
+        "prepare",
+        "prehistoric"
+      ]
+    },
+    {
+      "affix": "mis-",
+      "meaning": "wrongly, badly",
+      "childGloss": "wrongly",
+      "examples": [
+        "misbehave",
+        "misspell",
+        "mislead",
+        "mistake"
+      ]
+    },
+    {
+      "affix": "sub-",
+      "meaning": "under, below",
+      "childGloss": "under",
+      "examples": [
+        "submarine",
+        "subway",
+        "subtract",
+        "submerge"
+      ]
+    },
+    {
+      "affix": "trans-",
+      "meaning": "across, through",
+      "childGloss": "across",
+      "examples": [
+        "transport",
+        "transfer",
+        "translate",
+        "transmit"
+      ]
+    },
+    {
+      "affix": "anti-",
+      "meaning": "against",
+      "childGloss": "against",
+      "examples": [
+        "antiseptic",
+        "antisocial",
+        "antibiotic",
+        "anticlockwise"
+      ]
+    },
+    {
+      "affix": "super-",
+      "meaning": "above, beyond",
+      "childGloss": "above or extra",
+      "examples": [
+        "superhero",
+        "supermarket",
+        "superstar",
+        "supervise"
+      ]
+    },
+    {
+      "affix": "inter-",
+      "meaning": "between, among",
+      "childGloss": "between",
+      "examples": [
+        "interrupt",
+        "international",
+        "internet",
+        "interact"
+      ]
+    },
+    {
+      "affix": "semi-",
+      "meaning": "half, partly",
+      "childGloss": "half",
+      "examples": [
+        "semicircle",
+        "semifinal",
+        "semicolon",
+        "semi-detached"
+      ]
+    },
+    {
+      "affix": "non-",
+      "meaning": "not",
+      "childGloss": "not",
+      "examples": [
+        "nonsense",
+        "nonstop",
+        "nonfiction",
+        "nonliving"
+      ]
+    },
+    {
+      "affix": "over-",
+      "meaning": "too much, above",
+      "childGloss": "too much",
+      "examples": [
+        "overcook",
+        "overflow",
+        "overtake",
+        "overdue"
+      ]
+    },
+    {
+      "affix": "under-",
+      "meaning": "too little, below",
+      "childGloss": "below or not enough",
+      "examples": [
+        "underground",
+        "undercook",
+        "underwater",
+        "underestimate"
+      ]
+    },
+    {
+      "affix": "auto-",
+      "meaning": "self",
+      "childGloss": "self",
+      "examples": [
+        "automatic",
+        "autograph",
+        "autobiography",
+        "automobile"
+      ]
+    },
+    {
+      "affix": "ex-",
+      "meaning": "out, from",
+      "childGloss": "out",
+      "examples": [
+        "exit",
+        "export",
+        "extract",
+        "exhale"
+      ]
+    },
+    {
+      "affix": "de-",
+      "meaning": "down, remove, reverse",
+      "childGloss": "remove or down",
+      "examples": [
+        "defrost",
+        "deflate",
+        "descend",
+        "destruct"
+      ]
+    },
+    {
+      "affix": "co-",
+      "meaning": "together, with",
+      "childGloss": "together",
+      "examples": [
+        "cooperate",
+        "coexist",
+        "coauthor",
+        "coordinate"
+      ]
+    }
+  ],
+  "suffixes": [
+    {
+      "affix": "-tion / -sion",
+      "meaning": "the act or state of",
+      "childGloss": "makes a noun (an action or thing)",
+      "wordClass": "noun",
+      "examples": [
+        "action",
+        "creation",
+        "decision",
+        "celebration"
+      ]
+    },
+    {
+      "affix": "-ment",
+      "meaning": "the result or act of",
+      "childGloss": "makes a noun",
+      "wordClass": "noun",
+      "examples": [
+        "movement",
+        "enjoyment",
+        "argument",
+        "amazement"
+      ]
+    },
+    {
+      "affix": "-ful",
+      "meaning": "full of",
+      "childGloss": "full of",
+      "wordClass": "adjective",
+      "examples": [
+        "joyful",
+        "careful",
+        "colourful",
+        "powerful"
+      ]
+    },
+    {
+      "affix": "-less",
+      "meaning": "without",
+      "childGloss": "without",
+      "wordClass": "adjective",
+      "examples": [
+        "hopeless",
+        "careless",
+        "fearless",
+        "harmless"
+      ]
+    },
+    {
+      "affix": "-ous",
+      "meaning": "full of, having",
+      "childGloss": "full of",
+      "wordClass": "adjective",
+      "examples": [
+        "dangerous",
+        "famous",
+        "nervous",
+        "poisonous"
+      ]
+    },
+    {
+      "affix": "-able / -ible",
+      "meaning": "able to be",
+      "childGloss": "able to be",
+      "wordClass": "adjective",
+      "examples": [
+        "readable",
+        "comfortable",
+        "visible",
+        "sensible"
+      ]
+    },
+    {
+      "affix": "-ity",
+      "meaning": "the state of being",
+      "childGloss": "makes a noun",
+      "wordClass": "noun",
+      "examples": [
+        "ability",
+        "curiosity",
+        "activity",
+        "reality"
+      ]
+    },
+    {
+      "affix": "-ness",
+      "meaning": "the state or quality of",
+      "childGloss": "makes a noun",
+      "wordClass": "noun",
+      "examples": [
+        "kindness",
+        "darkness",
+        "happiness",
+        "sadness"
+      ]
+    },
+    {
+      "affix": "-ly",
+      "meaning": "in a certain way",
+      "childGloss": "makes an adverb (how)",
+      "wordClass": "adverb",
+      "examples": [
+        "quickly",
+        "kindly",
+        "slowly",
+        "bravely"
+      ]
+    },
+    {
+      "affix": "-er / -or",
+      "meaning": "a person or thing that does",
+      "childGloss": "one who does",
+      "wordClass": "noun",
+      "examples": [
+        "teacher",
+        "actor",
+        "painter",
+        "inventor"
+      ]
+    },
+    {
+      "affix": "-ist",
+      "meaning": "a person who does or believes",
+      "childGloss": "one who does",
+      "wordClass": "noun",
+      "examples": [
+        "artist",
+        "scientist",
+        "cyclist",
+        "pianist"
+      ]
+    },
+    {
+      "affix": "-ology",
+      "meaning": "the study of",
+      "childGloss": "the study of",
+      "wordClass": "noun",
+      "examples": [
+        "biology",
+        "geology",
+        "zoology",
+        "technology"
+      ]
+    },
+    {
+      "affix": "-ish",
+      "meaning": "like, somewhat",
+      "childGloss": "a bit like",
+      "wordClass": "adjective",
+      "examples": [
+        "childish",
+        "reddish",
+        "foolish",
+        "greenish"
+      ]
+    },
+    {
+      "affix": "-en",
+      "meaning": "to make or become",
+      "childGloss": "to make",
+      "wordClass": "verb",
+      "examples": [
+        "darken",
+        "strengthen",
+        "soften",
+        "brighten"
+      ]
+    },
+    {
+      "affix": "-ward",
+      "meaning": "in the direction of",
+      "childGloss": "towards",
+      "wordClass": "adverb",
+      "examples": [
+        "forward",
+        "backward",
+        "upward",
+        "homeward"
+      ]
+    },
+    {
+      "affix": "-hood",
+      "meaning": "the state or time of",
+      "childGloss": "the state of",
+      "wordClass": "noun",
+      "examples": [
+        "childhood",
+        "neighbourhood",
+        "brotherhood",
+        "falsehood"
+      ]
+    }
+  ]
+}

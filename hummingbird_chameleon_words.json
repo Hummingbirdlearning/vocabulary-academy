@@ -1,0 +1,928 @@
+{
+  "meta": {
+    "name": "Hummingbird Vocabulary - Chameleon (multiple-meaning) words",
+    "version": "1.0",
+    "purpose": "Polysemy / 'trap' words for selective 11+ VR and comprehension",
+    "count": 16,
+    "senseCount": 38,
+    "notes": "Each word carries >=2 senses. Detect chameleon words via senses (length>=2), not semanticField. Merge into master corpus; dedupe by headword (coarse/content already carry senses in the Year 5 file)."
+  },
+  "words": [
+    {
+      "id": "flag",
+      "headword": "flag",
+      "partOfSpeech": "noun",
+      "definition": "a piece of cloth used as a symbol or signal",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "banner",
+        "standard"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "They raised the flag at the start of the race.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "a piece of cloth used as a symbol or signal",
+          "synonyms": [
+            "banner",
+            "standard"
+          ],
+          "antonyms": [],
+          "exampleSentence": "They raised the flag at the start of the race.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "to become tired and lose energy",
+          "synonyms": [
+            "wilt",
+            "weaken"
+          ],
+          "antonyms": [
+            "revive",
+            "strengthen"
+          ],
+          "exampleSentence": "By mile ten the runners began to flag.",
+          "connotation": "negative"
+        }
+      ]
+    },
+    {
+      "id": "host",
+      "headword": "host",
+      "partOfSpeech": "noun",
+      "definition": "a person who entertains guests",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "entertainer",
+        "compere"
+      ],
+      "antonyms": [
+        "guest",
+        "visitor"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "As host, she welcomed everyone at the door.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "a person who entertains guests",
+          "synonyms": [
+            "entertainer",
+            "compere"
+          ],
+          "antonyms": [
+            "guest",
+            "visitor"
+          ],
+          "exampleSentence": "As host, she welcomed everyone at the door.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "a very large number of something",
+          "synonyms": [
+            "multitude",
+            "throng"
+          ],
+          "antonyms": [
+            "handful",
+            "few"
+          ],
+          "exampleSentence": "A whole host of problems appeared at once.",
+          "connotation": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "current",
+      "headword": "current",
+      "partOfSpeech": "adjective",
+      "definition": "happening or existing now",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "present",
+        "ongoing"
+      ],
+      "antonyms": [
+        "past",
+        "former"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The current head teacher began last year.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "happening or existing now",
+          "synonyms": [
+            "present",
+            "ongoing"
+          ],
+          "antonyms": [
+            "past",
+            "former"
+          ],
+          "exampleSentence": "The current head teacher began last year.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "a flow of water, air or electricity",
+          "synonyms": [
+            "flow",
+            "stream"
+          ],
+          "antonyms": [],
+          "exampleSentence": "A strong current pulled the boat downstream.",
+          "connotation": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "stage",
+      "headword": "stage",
+      "partOfSpeech": "noun",
+      "definition": "a raised platform for performing",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "platform",
+        "dais"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The actors stepped onto the brightly lit stage.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "a raised platform for performing",
+          "synonyms": [
+            "platform",
+            "dais"
+          ],
+          "antonyms": [],
+          "exampleSentence": "The actors stepped onto the brightly lit stage.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "a step or phase in a process",
+          "synonyms": [
+            "phase",
+            "step"
+          ],
+          "antonyms": [],
+          "exampleSentence": "The caterpillar reached the next stage of its life.",
+          "connotation": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "fine",
+      "headword": "fine",
+      "partOfSpeech": "adjective",
+      "definition": "of very high quality; excellent",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "splendid",
+        "superb"
+      ],
+      "antonyms": [
+        "poor",
+        "shoddy"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "They admired the fine craftsmanship of the clock.",
+      "sourceText": null,
+      "yearBand": 5,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "of very high quality; excellent",
+          "synonyms": [
+            "splendid",
+            "superb"
+          ],
+          "antonyms": [
+            "poor",
+            "shoddy"
+          ],
+          "exampleSentence": "They admired the fine craftsmanship of the clock.",
+          "connotation": "positive"
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "a sum of money paid as a punishment",
+          "synonyms": [
+            "penalty",
+            "charge"
+          ],
+          "antonyms": [],
+          "exampleSentence": "He paid a fine for returning the book late.",
+          "connotation": "negative"
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "very thin or delicate",
+          "synonyms": [
+            "delicate",
+            "slender"
+          ],
+          "antonyms": [
+            "thick",
+            "coarse"
+          ],
+          "exampleSentence": "A fine thread of silk held the locket.",
+          "connotation": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "prone",
+      "headword": "prone",
+      "partOfSpeech": "adjective",
+      "definition": "lying flat, face downwards",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "prostrate",
+        "face-down"
+      ],
+      "antonyms": [
+        "upright",
+        "supine"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "He lay prone on the grass to peer under the shed.",
+      "sourceText": null,
+      "yearBand": 6,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "lying flat, face downwards",
+          "synonyms": [
+            "prostrate",
+            "face-down"
+          ],
+          "antonyms": [
+            "upright",
+            "supine"
+          ],
+          "exampleSentence": "He lay prone on the grass to peer under the shed.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "likely to do or suffer from something",
+          "synonyms": [
+            "liable",
+            "inclined"
+          ],
+          "antonyms": [
+            "unlikely",
+            "resistant"
+          ],
+          "exampleSentence": "She is prone to daydreaming in lessons.",
+          "connotation": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "pedestrian",
+      "headword": "pedestrian",
+      "partOfSpeech": "noun",
+      "definition": "a person who is walking",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "walker",
+        "passer-by"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The pedestrian waited at the crossing.",
+      "sourceText": null,
+      "yearBand": 6,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "a person who is walking",
+          "synonyms": [
+            "walker",
+            "passer-by"
+          ],
+          "antonyms": [],
+          "exampleSentence": "The pedestrian waited at the crossing.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "dull and lacking imagination",
+          "synonyms": [
+            "mundane",
+            "uninspired"
+          ],
+          "antonyms": [
+            "exciting",
+            "original"
+          ],
+          "exampleSentence": "His pedestrian essay listed facts but said nothing new.",
+          "connotation": "negative"
+        }
+      ]
+    },
+    {
+      "id": "conscious",
+      "headword": "conscious",
+      "partOfSpeech": "adjective",
+      "definition": "awake and aware of one's surroundings",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "awake",
+        "aware"
+      ],
+      "antonyms": [
+        "unconscious",
+        "insensible"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "She was still conscious after the fall.",
+      "sourceText": null,
+      "yearBand": 6,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "awake and aware of one's surroundings",
+          "synonyms": [
+            "awake",
+            "aware"
+          ],
+          "antonyms": [
+            "unconscious",
+            "insensible"
+          ],
+          "exampleSentence": "She was still conscious after the fall.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "done on purpose; deliberate",
+          "synonyms": [
+            "deliberate",
+            "intentional"
+          ],
+          "antonyms": [
+            "accidental",
+            "unintentional"
+          ],
+          "exampleSentence": "He made a conscious effort to be kinder.",
+          "connotation": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "novel",
+      "headword": "novel",
+      "partOfSpeech": "noun",
+      "definition": "a long written story; a book",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "story",
+        "fiction"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "She read the whole novel in a weekend.",
+      "sourceText": null,
+      "yearBand": 6,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "a long written story; a book",
+          "synonyms": [
+            "story",
+            "fiction"
+          ],
+          "antonyms": [],
+          "exampleSentence": "She read the whole novel in a weekend.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "new, original and unusual",
+          "synonyms": [
+            "original",
+            "innovative"
+          ],
+          "antonyms": [
+            "familiar",
+            "conventional"
+          ],
+          "exampleSentence": "They came up with a novel solution to the puzzle.",
+          "connotation": "positive"
+        }
+      ]
+    },
+    {
+      "id": "bark",
+      "headword": "bark",
+      "partOfSpeech": "noun",
+      "definition": "the tough outer covering of a tree",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "rind",
+        "casing"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Rough bark protected the ancient oak.",
+      "sourceText": null,
+      "yearBand": 4,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "the tough outer covering of a tree",
+          "synonyms": [
+            "rind",
+            "casing"
+          ],
+          "antonyms": [],
+          "exampleSentence": "Rough bark protected the ancient oak.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "to make the sharp sound a dog makes",
+          "synonyms": [
+            "yap",
+            "woof"
+          ],
+          "antonyms": [],
+          "exampleSentence": "The dog began to bark at the postman.",
+          "connotation": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "spring",
+      "headword": "spring",
+      "partOfSpeech": "noun",
+      "definition": "the season after winter",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "springtime"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Daffodils bloom in early spring.",
+      "sourceText": null,
+      "yearBand": 4,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "the season after winter",
+          "synonyms": [
+            "springtime"
+          ],
+          "antonyms": [],
+          "exampleSentence": "Daffodils bloom in early spring.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "to jump suddenly upwards",
+          "synonyms": [
+            "leap",
+            "bound"
+          ],
+          "antonyms": [],
+          "exampleSentence": "The cat will spring onto the windowsill.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "a coil of metal that bounces back",
+          "synonyms": [
+            "coil"
+          ],
+          "antonyms": [],
+          "exampleSentence": "The spring in the old sofa had worn out.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "a place where water rises from the ground",
+          "synonyms": [
+            "source",
+            "wellspring"
+          ],
+          "antonyms": [],
+          "exampleSentence": "Cold, clear water bubbled from the mountain spring.",
+          "connotation": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "fair",
+      "headword": "fair",
+      "partOfSpeech": "adjective",
+      "definition": "just and reasonable",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "positive",
+      "synonyms": [
+        "just",
+        "even-handed"
+      ],
+      "antonyms": [
+        "unfair",
+        "biased"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "The referee made a fair decision.",
+      "sourceText": null,
+      "yearBand": 4,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "adjective",
+          "definition": "just and reasonable",
+          "synonyms": [
+            "just",
+            "even-handed"
+          ],
+          "antonyms": [
+            "unfair",
+            "biased"
+          ],
+          "exampleSentence": "The referee made a fair decision.",
+          "connotation": "positive"
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "light in colour",
+          "synonyms": [
+            "pale",
+            "blonde"
+          ],
+          "antonyms": [
+            "dark",
+            "swarthy"
+          ],
+          "exampleSentence": "She had fair hair and freckles.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "an outdoor event with rides and stalls",
+          "synonyms": [
+            "funfair",
+            "carnival"
+          ],
+          "antonyms": [],
+          "exampleSentence": "They rode the carousel at the summer fair.",
+          "connotation": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "headword": "light",
+      "partOfSpeech": "noun",
+      "definition": "brightness that lets us see",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "glow",
+        "illumination"
+      ],
+      "antonyms": [
+        "darkness",
+        "shadow"
+      ],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Sunlight poured light into the room.",
+      "sourceText": null,
+      "yearBand": 3,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "brightness that lets us see",
+          "synonyms": [
+            "glow",
+            "illumination"
+          ],
+          "antonyms": [
+            "darkness",
+            "shadow"
+          ],
+          "exampleSentence": "Sunlight poured light into the room.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "not heavy",
+          "synonyms": [
+            "weightless",
+            "featherlight"
+          ],
+          "antonyms": [
+            "heavy",
+            "weighty"
+          ],
+          "exampleSentence": "The bag was light enough to lift with one hand.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "adjective",
+          "definition": "pale in colour",
+          "synonyms": [
+            "pale",
+            "soft"
+          ],
+          "antonyms": [
+            "dark",
+            "deep"
+          ],
+          "exampleSentence": "She painted the wall a light blue.",
+          "connotation": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "trunk",
+      "headword": "trunk",
+      "partOfSpeech": "noun",
+      "definition": "the thick main stem of a tree",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "stem",
+        "bole"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "Ivy wound around the tree trunk.",
+      "sourceText": null,
+      "yearBand": 4,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "the thick main stem of a tree",
+          "synonyms": [
+            "stem",
+            "bole"
+          ],
+          "antonyms": [],
+          "exampleSentence": "Ivy wound around the tree trunk.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "an elephant's long nose",
+          "synonyms": [
+            "proboscis"
+          ],
+          "antonyms": [],
+          "exampleSentence": "The elephant lifted hay with its trunk.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "a large strong box for storage",
+          "synonyms": [
+            "chest",
+            "case"
+          ],
+          "antonyms": [],
+          "exampleSentence": "Old photographs lay inside the dusty trunk.",
+          "connotation": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "bat",
+      "headword": "bat",
+      "partOfSpeech": "noun",
+      "definition": "a small flying mammal active at night",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "flittermouse"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "A bat swooped through the twilight sky.",
+      "sourceText": null,
+      "yearBand": 4,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "a small flying mammal active at night",
+          "synonyms": [
+            "flittermouse"
+          ],
+          "antonyms": [],
+          "exampleSentence": "A bat swooped through the twilight sky.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "noun",
+          "definition": "a shaped stick used to hit a ball",
+          "synonyms": [
+            "club",
+            "racket"
+          ],
+          "antonyms": [],
+          "exampleSentence": "She gripped the cricket bat and waited.",
+          "connotation": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "wave",
+      "headword": "wave",
+      "partOfSpeech": "noun",
+      "definition": "a raised ridge of water moving on the sea",
+      "tier": 2,
+      "semanticField": "multiMeaning",
+      "intensityRank": null,
+      "connotation": "neutral",
+      "synonyms": [
+        "swell",
+        "breaker"
+      ],
+      "antonyms": [],
+      "morphology": {
+        "root": null,
+        "prefix": null,
+        "suffix": null,
+        "rootFamilyId": null
+      },
+      "exampleSentence": "A huge wave crashed against the rocks.",
+      "sourceText": null,
+      "yearBand": 4,
+      "figurativeDevice": null,
+      "senses": [
+        {
+          "partOfSpeech": "noun",
+          "definition": "a raised ridge of water moving on the sea",
+          "synonyms": [
+            "swell",
+            "breaker"
+          ],
+          "antonyms": [],
+          "exampleSentence": "A huge wave crashed against the rocks.",
+          "connotation": "neutral"
+        },
+        {
+          "partOfSpeech": "verb",
+          "definition": "to move your hand to and fro in greeting",
+          "synonyms": [
+            "gesture",
+            "signal"
+          ],
+          "antonyms": [],
+          "exampleSentence": "He waved goodbye from the train window.",
+          "connotation": "neutral"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hummingbird Vocabulary Academy</title>
+<style>
+  :root{
+    --teal: #0f766e;
+    --teal-dark: #0b5b55;
+    --teal-light: #ccfbf1;
+    --coral: #f4604b;
+    --coral-light: #ffe4e0;
+    --cream: #fffbf5;
+    --ink: #1f2937;
+    --muted: #6b7280;
+    --green: #16a34a;
+    --green-bg: #dcfce7;
+    --red: #dc2626;
+    --red-bg: #fee2e2;
+  }
+  *{ box-sizing: border-box; }
+  body{
+    margin:0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+  }
+  header{
+    background: var(--teal);
+    color: #fff;
+    padding: 1rem 1.5rem;
+  }
+  .logo{
+    display:flex;
+    align-items:center;
+    gap:0.6rem;
+    font-size:1.3rem;
+    font-weight:700;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .logo .bird{ font-size:1.6rem; }
+  .controls{
+    max-width: 900px;
+    margin: 0 auto;
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:1rem;
+    padding: 1rem 1.5rem;
+  }
+  .control-group{
+    display:flex;
+    align-items:center;
+    gap:0.4rem;
+    font-size:0.95rem;
+  }
+  .control-group select{
+    padding: 0.3rem 0.5rem;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    font-size: 0.95rem;
+  }
+  .mode-tabs{
+    display:flex;
+    gap:0.5rem;
+    margin-left: auto;
+  }
+  .tab{
+    padding: 0.5rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--teal);
+    background: #fff;
+    color: var(--teal);
+    font-weight:600;
+    cursor:pointer;
+    font-size:0.9rem;
+  }
+  .tab.active{
+    background: var(--teal);
+    color: #fff;
+  }
+  .score{
+    font-weight:700;
+    color: var(--teal-dark);
+    font-size:0.95rem;
+    white-space:nowrap;
+  }
+  .mode-desc{
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1.5rem 1rem;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  main{
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1.5rem 3rem;
+  }
+  .card{
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 2px 10px rgba(15,118,110,0.08);
+    padding: 1.75rem;
+    text-align:center;
+  }
+  .prompt-label{
+    color: var(--muted);
+    font-size:0.95rem;
+    margin-bottom:0.4rem;
+  }
+  .headword{
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--teal-dark);
+    margin-bottom: 0.2rem;
+  }
+  .pos{
+    font-style: italic;
+    color: var(--muted);
+    margin-bottom: 1.25rem;
+    font-size:0.9rem;
+  }
+  .options{
+    display:grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+    margin-bottom: 1.25rem;
+  }
+  @media (max-width: 560px){
+    .options{ grid-template-columns: 1fr; }
+  }
+  .option{
+    padding: 0.85rem 1rem;
+    border-radius: 10px;
+    border: 2px solid #e5e7eb;
+    background: #fff;
+    font-size: 1.05rem;
+    cursor:pointer;
+    transition: border-color 0.15s, background 0.15s;
+  }
+  .option:hover:not(:disabled){
+    border-color: var(--teal);
+    background: var(--teal-light);
+  }
+  .option:disabled{ cursor: default; }
+  .option.correct{
+    border-color: var(--green);
+    background: var(--green-bg);
+    font-weight:700;
+  }
+  .option.incorrect{
+    border-color: var(--red);
+    background: var(--red-bg);
+  }
+  .feedback{ min-height: 1.5rem; margin-bottom: 1rem; }
+  .correct-text{ color: var(--green); font-weight:700; margin-bottom:0.4rem; }
+  .incorrect-text{ color: var(--red); font-weight:700; margin-bottom:0.4rem; }
+  .definition{ margin-bottom: 0.3rem; }
+  .example{ color: var(--muted); font-style: italic; }
+  .next-btn, .check-btn{
+    padding: 0.7rem 1.6rem;
+    border-radius: 999px;
+    border: none;
+    background: var(--coral);
+    color: #fff;
+    font-weight:700;
+    font-size: 1rem;
+    cursor:pointer;
+  }
+  .check-btn:disabled{
+    background: #d1d5db;
+    cursor: not-allowed;
+  }
+  .empty{
+    background:#fff;
+    border-radius:14px;
+    padding:2rem;
+    text-align:center;
+    color: var(--muted);
+    box-shadow: 0 2px 10px rgba(15,118,110,0.08);
+  }
+  .connotation-tag{
+    display:inline-block;
+    background: var(--coral-light);
+    color: var(--coral);
+    border-radius: 999px;
+    padding: 0.2rem 0.8rem;
+    font-size: 0.85rem;
+    font-weight:700;
+    margin-bottom: 1.25rem;
+  }
+  .scale{
+    display:flex;
+    align-items:center;
+    gap:0.75rem;
+    margin-bottom: 1.5rem;
+  }
+  .scale-label{
+    font-size:0.8rem;
+    color: var(--muted);
+    font-weight:700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    flex-shrink:0;
+  }
+  .slots{
+    flex:1;
+    display:flex;
+    gap:0.6rem;
+    border: 2px dashed #d1d5db;
+    border-radius: 12px;
+    padding: 0.75rem;
+    min-height: 4.5rem;
+    align-items:center;
+    justify-content: center;
+  }
+  .slot{
+    flex:1;
+    min-height: 3rem;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .bank{
+    display:flex;
+    flex-wrap:wrap;
+    gap:0.6rem;
+    justify-content:center;
+    margin-bottom: 1.25rem;
+    min-height: 3rem;
+  }
+  .tile{
+    padding: 0.6rem 1.1rem;
+    border-radius: 10px;
+    border: 2px solid var(--teal);
+    background: var(--teal-light);
+    color: var(--teal-dark);
+    font-weight:700;
+    cursor:pointer;
+    user-select:none;
+    transition: transform 0.1s;
+  }
+  .tile:hover{ transform: translateY(-2px); }
+  .tile.correct{
+    border-color: var(--green);
+    background: var(--green-bg);
+    color: var(--green);
+    cursor:default;
+  }
+  .tile.incorrect{
+    border-color: var(--red);
+    background: var(--red-bg);
+    color: var(--red);
+    cursor:default;
+  }
+  .order-key{
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  .actions{ min-height: 2.5rem; }
+  .progress-wrap{ margin-bottom: 1.25rem; }
+  .progress-text{
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 0.35rem;
+    text-align: left;
+  }
+  .progress-bar{
+    background: #e5e7eb;
+    border-radius: 999px;
+    height: 8px;
+    overflow: hidden;
+  }
+  .progress-fill{
+    background: var(--coral);
+    height: 100%;
+    transition: width 0.2s;
+  }
+  .select-card{
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 2px 10px rgba(15,118,110,0.08);
+    padding: 1.75rem;
+  }
+  .select-card h2{
+    margin-top:0;
+    color: var(--teal-dark);
+  }
+  .round-length{
+    display:flex;
+    align-items:center;
+    gap:0.6rem;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+    flex-wrap: wrap;
+  }
+  .round-length input{
+    width: 4.5rem;
+    padding: 0.35rem 0.5rem;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    font-size: 1rem;
+    text-align:center;
+  }
+  .category-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    gap: 0.75rem;
+  }
+  .category-btn{
+    padding: 0.9rem 1rem;
+    border-radius: 12px;
+    border: 2px solid var(--teal);
+    background: #fff;
+    color: var(--teal-dark);
+    font-weight:700;
+    cursor:pointer;
+    text-align:left;
+    font-size: 0.95rem;
+  }
+  .category-btn:hover:not(:disabled){
+    background: var(--teal-light);
+  }
+  .category-btn:disabled{
+    border-color:#e5e7eb;
+    color:#9ca3af;
+    cursor:not-allowed;
+  }
+  .category-btn .count{
+    display:block;
+    font-weight:400;
+    font-size:0.8rem;
+    margin-top:0.25rem;
+    opacity:0.85;
+  }
+  .score-display{
+    font-size: 1.6rem;
+    font-weight:800;
+    color: var(--teal-dark);
+    margin: 0.5rem 0 1.5rem;
+  }
+  .complete-actions{
+    display:flex;
+    flex-wrap:wrap;
+    gap:0.75rem;
+    justify-content:center;
+  }
+  .secondary-btn{
+    padding: 0.7rem 1.6rem;
+    border-radius: 999px;
+    border: 2px solid var(--teal);
+    background: #fff;
+    color: var(--teal);
+    font-weight:700;
+    font-size: 1rem;
+    cursor:pointer;
+  }
+  .morph-family{
+    margin-top: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+  .morph-word{
+    font-size: 0.88rem;
+    color: var(--ink);
+    background: var(--teal-light);
+    border-radius: 6px;
+    padding: 0.35rem 0.6rem;
+  }
+  .def-list{
+    margin-top: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+  .def-row{
+    font-size: 0.88rem;
+    padding: 0.3rem 0.6rem;
+    border-radius: 6px;
+    background: var(--cream);
+    border: 1px solid #e5e7eb;
+  }
+  .def-correct{
+    background: var(--green-bg);
+    border-color: var(--green);
+  }
+  .def-target{
+    background: var(--teal-light);
+    border-color: var(--teal);
+  }
+  .def-divider{
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-top: 0.6rem;
+  }
+  .def-word{ font-weight: 600; }
+  .def-text{ color: var(--muted); }
+  .def-text-sm{ font-size: 0.82rem; color: var(--muted); }
+  .review-badge{
+    background: var(--coral);
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    padding: 0.35rem 0.9rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    align-self: center;
+  }
+  .review-badge:hover{ filter: brightness(0.9); }
+  .review-badge.hidden{ display: none; }
+  .reset-btn{
+    background: none;
+    border: 1px solid #d1d5db;
+    color: var(--muted);
+    border-radius: 6px;
+    padding: 0.3rem 0.7rem;
+    font-size: 0.78rem;
+    cursor: pointer;
+    align-self: center;
+    white-space: nowrap;
+  }
+  .reset-btn:hover{ border-color: var(--red); color: var(--red); }
+  .mistakes-empty{
+    text-align: center;
+    padding: 2rem 0 1rem;
+    color: var(--muted);
+    font-size: 1rem;
+  }
+  .mastered-tag{
+    display: inline-block;
+    background: #fef08a;
+    color: #78350f;
+    border-radius: 4px;
+    padding: 0.1rem 0.45rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin-left: 0.4rem;
+    vertical-align: middle;
+  }
+  .mistakes-summary{
+    margin: 0.75rem 0 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+  .mastered-line{ font-weight: 600; color: var(--green); }
+  .still-line{ color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo"><span class="bird">🐦</span><span>Hummingbird Vocabulary Academy</span></div>
+</header>
+<div class="controls">
+  <div class="control-group">
+    <label for="yearBand">Year</label>
+    <select id="yearBand"></select>
+  </div>
+  <div class="control-group">
+    <label><input type="checkbox" id="scopeBelow" checked> Include earlier years</label>
+  </div>
+  <div class="mode-tabs">
+    <button class="tab active" data-mode="synonym">Synonym Drill</button>
+    <button class="tab" data-mode="antonym">Antonym Drill</button>
+    <button class="tab" data-mode="gradient">Gradient Ordering</button>
+    <button class="tab" data-mode="morphology">Morphology Builder</button>
+  </div>
+  <button class="review-badge hidden" id="reviewBadge">Words to review: 0</button>
+  <button class="reset-btn" id="resetBtn">Reset progress</button>
+  <div class="score" id="score"></div>
+</div>
+<div class="mode-desc" id="modeDesc"></div>
+<main id="app"></main>
+
+<script>
+  let WORDS = [];
+  let MORPH_ROOTS = [];
+  let SUPPORT_DEFS = {};
+
+  const CATEGORIES = [
+    { value: 'emotion', label: 'Emotion' },
+    { value: 'verb', label: 'Verbs' },
+    { value: 'movement', label: 'Action & Movement' },
+    { value: 'character', label: 'Personality & Character' },
+    { value: 'imagery', label: 'Imagery' },
+    { value: 'sensory', label: 'Senses' },
+    { value: 'setting', label: 'Setting & Atmosphere' },
+    { value: 'connective', label: 'Connectives' },
+    { value: 'abstractNoun', label: 'Abstract Nouns' },
+    { value: 'multiMeaning', label: 'Multiple-Meaning' },
+    { value: 'mixed', label: 'Mixed' },
+  ];
+
+  const MODE_DESCRIPTIONS = {
+    synonym: 'Synonym Drill: pick the word that means the same as the word shown.',
+    antonym: 'Antonym Drill: pick the word that means the OPPOSITE of the word shown. Watch out — one option will be a similar word, not an opposite!',
+    gradient: 'Gradient Ordering: these words share a feeling but differ in strength. Click them into the scale from mildest to most intense, then check your order.',
+    morphology: 'Morphology Builder: identify what a Latin or Greek root means, then see the whole family of words it unlocks.',
+    mistakes: 'Practice my mistakes: synonym drill on every word you\'ve got wrong. A word leaves this list once you\'ve answered it correctly 3 times in a row.',
+  };
+
+  const settings = { yearBand: 5, includeBelow: true, roundLength: 12 };
+  let mode = 'synonym';
+  let appState = 'select'; // 'select' | 'drill' | 'complete' | 'finished'
+  let currentCategory = null;
+  let round = null; // { items, index, correct, recentOptions }
+  let choiceState = null;
+  let gradState = null;
+  let morphState = null;
+
+  // ---------- Progress store (single source of truth for localStorage) ----------
+  // To swap localStorage for a server API, change only this module.
+  const progressStore = (() => {
+    const KEY = 'hummingbird_progress_v1';
+    // Streaks live in memory only — automatically reset to 0 on every page load.
+    // localStorage stores only { seen, wrong }, never streak.
+    const sessionStreaks = {};
+
+    function load()  { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } }
+    function save(d) { try { localStorage.setItem(KEY, JSON.stringify(d)); } catch(e) { console.warn('progressStore save failed', e); } }
+    function mk(wordId, drillType) { return `${drillType}::${wordId}`; }
+
+    function get(wordId, drillType) {
+      const stored = load()[mk(wordId, drillType)] || { seen: 0, wrong: 0 };
+      return { ...stored, streak: sessionStreaks[mk(wordId, drillType)] || 0 };
+    }
+
+    // Returns 'mastered' when the word reaches 3 correct in a row this session,
+    // null otherwise. On mastery, wrong is cleared in localStorage immediately.
+    function recordResult(wordId, drillType, isCorrect) {
+      const key = mk(wordId, drillType);
+      const d = load();
+      const e = d[key] || { seen: 0, wrong: 0 };
+      e.seen++;
+      if(isCorrect) {
+        sessionStreaks[key] = (sessionStreaks[key] || 0) + 1;
+      } else {
+        e.wrong++;
+        sessionStreaks[key] = 0;
+      }
+      d[key] = e;
+      save(d);
+      if((sessionStreaks[key] || 0) >= 3) {
+        e.wrong = 0;          // permanently exit still-learning pool
+        d[key] = e;
+        save(d);
+        delete sessionStreaks[key];
+        return 'mastered';
+      }
+      return null;
+    }
+
+    function getStillLearningIds(drillTypes) {
+      const d = load();
+      const ids = new Set();
+      Object.entries(d).forEach(([key, e]) => {
+        if(e.wrong > 0) {
+          const sep = key.indexOf('::');
+          const dt  = key.slice(0, sep);
+          const id  = key.slice(sep + 2);
+          if(!drillTypes || drillTypes.includes(dt)) ids.add(id);
+        }
+      });
+      return [...ids];
+    }
+
+    function getStillLearningCount() {
+      return getStillLearningIds(['synonym','antonym','gradient']).length;
+    }
+
+    function clear() {
+      Object.keys(sessionStreaks).forEach(k => delete sessionStreaks[k]);
+      try { localStorage.removeItem(KEY); } catch {}
+    }
+
+    return { get, recordResult, getStillLearningIds, getStillLearningCount, clear };
+  })();
+
+  function shuffle(arr){
+    const a = [...arr];
+    for(let i = a.length - 1; i > 0; i--){
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+
+  function escapeHtml(str){
+    return String(str).replace(/[&<>"']/g, c => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    }[c]));
+  }
+
+  function capitalize(s){
+    return s.charAt(0).toUpperCase() + s.slice(1);
+  }
+
+  function defOf(word){
+    const entry = WORDS.find(w => w.headword.toLowerCase() === word.toLowerCase());
+    if(entry) return entry.definition;
+    return SUPPORT_DEFS[word.toLowerCase()] || null;
+  }
+
+  function getPool(){
+    return WORDS.filter(w => settings.includeBelow
+      ? w.yearBand <= settings.yearBand
+      : w.yearBand === settings.yearBand);
+  }
+
+  function getCategoryPool(category){
+    const pool = getPool();
+    if(category === 'mixed') return pool;
+    if(category === 'multiMeaning') return pool.filter(w => Array.isArray(w.senses) && w.senses.length >= 2);
+    return pool.filter(w => w.semanticField === category);
+  }
+
+  function getEligiblePool(modeName, category){
+    const pool = getCategoryPool(category);
+    if(modeName === 'synonym') return pool.filter(w => w.synonyms && w.synonyms.length);
+    if(modeName === 'antonym') return pool.filter(w => w.antonyms && w.antonyms.length);
+    return pool.filter(w => w.semanticField === 'emotion' && w.intensityRank != null);
+  }
+
+  // Sorts a pool from easiest (lowest yearBand) to hardest, shuffling words
+  // within the same year band so repeats of a cycle don't feel identical.
+  function buildDifficultyQueue(pool){
+    const byBand = {};
+    pool.forEach(w => (byBand[w.yearBand] = byBand[w.yearBand] || []).push(w));
+    return Object.keys(byBand)
+      .map(Number)
+      .sort((a, b) => a - b)
+      .flatMap(band => shuffle(byBand[band]));
+  }
+
+  // Orders a category's eligible words: unseen first, then previously-wrong,
+  // then already-mastered, each tier easy-to-hard.
+  function buildPriorityQueue(modeName, category){
+    const pool = getEligiblePool(modeName, category);
+    const unseen = [], wrongPrev = [], seenOk = [];
+    pool.forEach(w => {
+      const st = progressStore.get(w.id, modeName);
+      if(st.seen === 0)                        unseen.push(w);
+      else if(st.wrong > 0 && st.streak < 3)  wrongPrev.push(w);
+      else                                     seenOk.push(w);
+    });
+    return [...buildDifficultyQueue(unseen), ...buildDifficultyQueue(wrongPrev), ...buildDifficultyQueue(seenOk)];
+  }
+
+  // Greedily groups a queue of emotion words into same-connotation sets of
+  // 3-4 for Gradient Ordering, consuming each word at most once.
+  function formGradientGroups(queue){
+    const remaining = [...queue];
+    const groups = [];
+    while(remaining.length >= 3){
+      const anchor = remaining[0];
+      const matchIdxs = [0];
+      for(let i = 1; i < remaining.length && matchIdxs.length < 4; i++){
+        if(remaining[i].connotation === anchor.connotation) matchIdxs.push(i);
+      }
+      if(matchIdxs.length < 3){ remaining.shift(); continue; }
+      const group = matchIdxs.map(i => remaining[i]);
+      matchIdxs.sort((a, b) => b - a).forEach(i => remaining.splice(i, 1));
+      groups.push(group);
+    }
+    return groups;
+  }
+
+  function buildRoundItems(modeName, category){
+    if(modeName === 'mistakes'){
+      const ids = progressStore.getStillLearningIds(['synonym','antonym','gradient']);
+      const pool = WORDS.filter(w => ids.includes(w.id) && w.synonyms && w.synonyms.length);
+      return shuffle(pool).slice(0, Math.min(settings.roundLength, pool.length));
+    }
+    if(modeName === 'morphology'){
+      return shuffle(MORPH_ROOTS).slice(0, Math.min(settings.roundLength, MORPH_ROOTS.length));
+    }
+    const queue = buildPriorityQueue(modeName, category);
+    if(modeName === 'gradient'){
+      const groups = formGradientGroups(queue);
+      return groups.slice(0, Math.min(settings.roundLength, groups.length));
+    }
+    return queue.slice(0, Math.min(settings.roundLength, queue.length));
+  }
+
+  function categoryQuestionCount(modeName, category){
+    if(modeName === 'mistakes') return progressStore.getStillLearningCount();
+    if(modeName === 'morphology') return MORPH_ROOTS.length;
+    if(modeName === 'gradient') return formGradientGroups(buildPriorityQueue('gradient', category)).length;
+    return getEligiblePool(modeName, category).length;
+  }
+
+  function updateModeDesc(){
+    document.getElementById('modeDesc').textContent = MODE_DESCRIPTIONS[mode];
+  }
+
+  // ---------- Top-level render ----------
+  function renderApp(){
+    updateModeDesc();
+    const app = document.getElementById('app');
+    const scoreEl = document.getElementById('score');
+    if(appState === 'drill' && round){
+      scoreEl.textContent = `Question ${round.index + 1} of ${round.items.length}`;
+    } else {
+      scoreEl.textContent = '';
+    }
+    if(appState === 'select') renderSelectScreen(app);
+    else if(appState === 'drill') renderDrillScreen(app);
+    else if(appState === 'complete') renderCompleteScreen(app);
+    else if(appState === 'finished') renderFinishedScreen(app);
+  }
+
+  // ---------- Category & round-length picker ----------
+  function renderSelectScreen(app){
+    if(mode === 'mistakes'){
+      const count = progressStore.getStillLearningCount();
+      if(count === 0){
+        app.innerHTML = `
+          <div class="select-card">
+            <h2 style="color:var(--coral)">Practice my mistakes</h2>
+            <div class="mistakes-empty">
+              <div style="font-size:2rem;margin-bottom:0.5rem">🎉</div>
+              <p>No mistakes yet — keep drilling to build your list!</p>
+            </div>
+          </div>
+        `;
+        return;
+      }
+      app.innerHTML = `
+        <div class="select-card">
+          <h2 style="color:var(--coral)">Practice my mistakes</h2>
+          <p style="margin:0 0 1rem;color:var(--muted)">${count} word${count === 1 ? '' : 's'} still to master. Get each one right 3 times in a row and it leaves this list.</p>
+          <div class="round-length">
+            <label for="roundLength">Words per round</label>
+            <input type="number" id="roundLength" min="4" max="${count}" step="1" value="${Math.min(settings.roundLength, count)}">
+            <span>words (4–${count})</span>
+          </div>
+          <div class="category-grid" style="margin-top:1.5rem">
+            <button class="category-btn" id="startMistakesBtn" style="border-color:var(--coral)">
+              Start practice
+              <span class="count">${count} word${count === 1 ? '' : 's'} to review</span>
+            </button>
+          </div>
+        </div>
+      `;
+      document.getElementById('roundLength').addEventListener('change', e => {
+        let v = parseInt(e.target.value, 10);
+        if(isNaN(v)) v = 12;
+        v = Math.max(4, Math.min(count, v));
+        settings.roundLength = v;
+        e.target.value = v;
+      });
+      document.getElementById('startMistakesBtn').addEventListener('click', () => {
+        currentCategory = null;
+        startRound();
+      });
+      return;
+    }
+    if(mode === 'morphology'){
+      app.innerHTML = `
+        <div class="select-card">
+          <h2>Morphology Builder</h2>
+          <p style="margin:0 0 1rem;color:var(--muted)">Learn the Latin and Greek roots that unlock hundreds of words. Each question shows a root — you identify its meaning, then see the whole word family.</p>
+          <div class="round-length">
+            <label for="roundLength">Roots per round</label>
+            <input type="number" id="roundLength" min="4" max="${MORPH_ROOTS.length}" step="1" value="${Math.min(settings.roundLength, MORPH_ROOTS.length)}">
+            <span>roots (4–${MORPH_ROOTS.length})</span>
+          </div>
+          <div class="category-grid" style="margin-top:1.5rem">
+            <button class="category-btn" id="startMorphBtn">
+              Start drill
+              <span class="count">${MORPH_ROOTS.length} roots available</span>
+            </button>
+          </div>
+        </div>
+      `;
+      document.getElementById('roundLength').addEventListener('change', e => {
+        let v = parseInt(e.target.value, 10);
+        if(isNaN(v)) v = 12;
+        v = Math.max(4, Math.min(MORPH_ROOTS.length, v));
+        settings.roundLength = v;
+        e.target.value = v;
+      });
+      document.getElementById('startMorphBtn').addEventListener('click', () => {
+        currentCategory = null;
+        startRound();
+      });
+      return;
+    }
+    const cards = CATEGORIES.map(cat => {
+      const count = categoryQuestionCount(mode, cat.value);
+      const unit = mode === 'gradient'
+        ? (count === 1 ? 'question' : 'questions')
+        : (count === 1 ? 'word' : 'words');
+      const disabled = count === 0;
+      return `<button class="category-btn" data-category="${cat.value}" ${disabled ? 'disabled' : ''}>
+        ${escapeHtml(cat.label)}
+        <span class="count">${count} ${unit}</span>
+      </button>`;
+    }).join('');
+
+    app.innerHTML = `
+      <div class="select-card">
+        <h2>Choose a category</h2>
+        <div class="round-length">
+          <label for="roundLength">Round length</label>
+          <input type="number" id="roundLength" min="4" max="30" step="1" value="${settings.roundLength}">
+          <span>questions (4-30)</span>
+        </div>
+        <div class="category-grid">${cards}</div>
+      </div>
+    `;
+
+    document.getElementById('roundLength').addEventListener('change', e => {
+      let v = parseInt(e.target.value, 10);
+      if(isNaN(v)) v = 12;
+      v = Math.max(4, Math.min(30, v));
+      settings.roundLength = v;
+      e.target.value = v;
+    });
+
+    app.querySelectorAll('.category-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentCategory = btn.dataset.category;
+        startRound();
+      });
+    });
+  }
+
+  function startRound(){
+    const items = buildRoundItems(mode, currentCategory);
+    if(items.length === 0){
+      appState = 'select';
+      renderApp();
+      return;
+    }
+    round = { items, index: 0, correct: 0, masteredCount: 0, recentOptions: [] };
+    appState = 'drill';
+    renderApp();
+  }
+
+  function finishQuestion(){
+    round.index++;
+    if(round.index >= round.items.length) appState = 'complete';
+    renderApp();
+  }
+
+  function renderDrillScreen(app){
+    const item = round.items[round.index];
+    const progressPct = Math.round((round.index / round.items.length) * 100);
+    const progressHtml = `
+      <div class="progress-wrap">
+        <div class="progress-text">Question ${round.index + 1} of ${round.items.length}</div>
+        <div class="progress-bar"><div class="progress-fill" style="width:${progressPct}%"></div></div>
+      </div>
+    `;
+    if(mode === 'gradient') renderGradientCard(app, item, progressHtml);
+    else if(mode === 'morphology') renderMorphCard(app, item, progressHtml);
+    else if(mode === 'mistakes') renderChoiceCard(app, item, progressHtml, 'synonym');
+    else renderChoiceCard(app, item, progressHtml, mode);
+  }
+
+  function renderCompleteScreen(app){
+    if(mode === 'mistakes'){
+      const remaining = progressStore.getStillLearningCount();
+      if(remaining === 0){
+        app.innerHTML = `
+          <div class="select-card" style="text-align:center;">
+            <div style="font-size:2.5rem;margin-bottom:0.5rem">🎉</div>
+            <h2 style="color:var(--teal)">All caught up!</h2>
+            <p style="color:var(--muted);margin:0 0 1.5rem">You've mastered every word on your review list. Keep drilling to build new challenges.</p>
+            <div class="complete-actions">
+              <button class="next-btn" id="backBtn">Back to drills</button>
+            </div>
+          </div>
+        `;
+        document.getElementById('backBtn').addEventListener('click', () => {
+          mode = 'synonym';
+          document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+          document.querySelector('.tab[data-mode="synonym"]').classList.add('active');
+          appState = 'select';
+          renderApp();
+        });
+        return;
+      }
+      const mc = round.masteredCount;
+      app.innerHTML = `
+        <div class="select-card" style="text-align:center;">
+          <h2>Practice round complete!</h2>
+          <div class="score-display">${round.correct} / ${round.items.length} correct</div>
+          <div class="mistakes-summary">
+            ${mc > 0 ? `<div class="mastered-line">⭐ ${mc} word${mc === 1 ? '' : 's'} mastered this round</div>` : ''}
+            <div class="still-line">${remaining} word${remaining === 1 ? '' : 's'} still to review</div>
+          </div>
+          <div class="complete-actions">
+            <button class="next-btn" id="repeatBtn">Keep practising</button>
+            <button class="secondary-btn" id="backBtn">Back to drills</button>
+          </div>
+        </div>
+      `;
+      document.getElementById('repeatBtn').addEventListener('click', startRound);
+      document.getElementById('backBtn').addEventListener('click', () => {
+        appState = 'select';
+        renderApp();
+      });
+      return;
+    }
+
+    app.innerHTML = `
+      <div class="select-card" style="text-align:center;">
+        <h2>Round complete!</h2>
+        <div class="score-display">${round.correct} / ${round.items.length} correct</div>
+        <div class="complete-actions">
+          <button class="next-btn" id="repeatBtn">Repeat this category</button>
+          <button class="secondary-btn" id="categoryBtn">Choose another category</button>
+          <button class="secondary-btn" id="finishBtn">Finish</button>
+        </div>
+      </div>
+    `;
+    document.getElementById('repeatBtn').addEventListener('click', startRound);
+    document.getElementById('categoryBtn').addEventListener('click', () => {
+      appState = 'select';
+      renderApp();
+    });
+    document.getElementById('finishBtn').addEventListener('click', () => {
+      appState = 'finished';
+      renderApp();
+    });
+  }
+
+  function renderFinishedScreen(app){
+    app.innerHTML = `
+      <div class="select-card" style="text-align:center;">
+        <h2>Well done!</h2>
+        <p>You've finished this drill session. Pick a category whenever you're ready to keep going.</p>
+        <div class="complete-actions">
+          <button class="next-btn" id="backBtn">Back to categories</button>
+        </div>
+      </div>
+    `;
+    document.getElementById('backBtn').addEventListener('click', () => {
+      appState = 'select';
+      renderApp();
+    });
+  }
+
+  // ---------- Synonym & Antonym Drills ----------
+  function buildSynonymQuestionState(target){
+    const categoryPool = getEligiblePool('synonym', currentCategory);
+    const fallbackPool = categoryPool.length >= 4 ? categoryPool : getPool().filter(w => w.synonyms && w.synonyms.length);
+
+    const correct = target.synonyms[Math.floor(Math.random() * target.synonyms.length)];
+
+    function gatherCandidates(includeAntonyms){
+      const set = new Set();
+      fallbackPool.forEach(w => {
+        if(w.id === target.id) return;
+        const words = includeAntonyms ? [...(w.synonyms || []), ...(w.antonyms || [])] : (w.synonyms || []);
+        words.forEach(s => {
+          if(s.toLowerCase() === correct.toLowerCase()) return;
+          if(target.synonyms.some(ts => ts.toLowerCase() === s.toLowerCase())) return;
+          if(!includeAntonyms && (target.antonyms || []).some(ta => ta.toLowerCase() === s.toLowerCase())) return;
+          if(s.toLowerCase() === target.headword.toLowerCase()) return;
+          set.add(s);
+        });
+      });
+      return set;
+    }
+
+    const candidates = gatherCandidates(false);
+    const fresh = [...candidates].filter(s => !round.recentOptions.includes(s.toLowerCase()));
+    const candidatePool = fresh.length >= 3 ? fresh : [...candidates];
+    let distractors = shuffle(candidatePool).slice(0, 3);
+
+    if(distractors.length < 3){
+      const more = gatherCandidates(true);
+      const need = 3 - distractors.length;
+      const moreFresh = [...more].filter(s => !distractors.includes(s) && !round.recentOptions.includes(s.toLowerCase()));
+      const morePool = moreFresh.length >= need ? moreFresh : [...more].filter(s => !distractors.includes(s));
+      distractors = distractors.concat(shuffle(morePool).slice(0, need));
+    }
+
+    const options = shuffle([correct, ...distractors]);
+    markChoiceRecent(target, options);
+    return { target, correct, options, answered: false };
+  }
+
+  // The opposite of the synonym question: correct answer comes from
+  // `antonyms`, and one distractor is deliberately drawn from the target's
+  // own `synonyms` so the child has to tell "similar" from "opposite".
+  function buildAntonymQuestionState(target){
+    const categoryPool = getEligiblePool('antonym', currentCategory);
+    const fallbackPool = categoryPool.length >= 4 ? categoryPool : getPool().filter(w => w.antonyms && w.antonyms.length);
+
+    const correct = target.antonyms[Math.floor(Math.random() * target.antonyms.length)];
+
+    const exclude = new Set([
+      correct.toLowerCase(),
+      target.headword.toLowerCase(),
+      ...target.antonyms.map(a => a.toLowerCase()),
+    ]);
+
+    let distractors = [];
+
+    // Force one distractor from the target's own synonyms (similar, not opposite).
+    const synOptions = (target.synonyms || []).filter(s => !exclude.has(s.toLowerCase()));
+    if(synOptions.length){
+      const pick = synOptions[Math.floor(Math.random() * synOptions.length)];
+      distractors.push(pick);
+      exclude.add(pick.toLowerCase());
+    }
+
+    function gatherCandidates(includeSynonyms){
+      const set = new Set();
+      fallbackPool.forEach(w => {
+        if(w.id === target.id) return;
+        const words = includeSynonyms ? [...(w.antonyms || []), ...(w.synonyms || [])] : (w.antonyms || []);
+        words.forEach(s => {
+          if(exclude.has(s.toLowerCase())) return;
+          set.add(s);
+        });
+      });
+      return set;
+    }
+
+    const candidates = gatherCandidates(false);
+    const fresh = [...candidates].filter(s => !round.recentOptions.includes(s.toLowerCase()));
+    const need = 3 - distractors.length;
+    const candidatePool = fresh.length >= need ? fresh : [...candidates];
+    distractors = distractors.concat(shuffle(candidatePool).slice(0, need));
+
+    if(distractors.length < 3){
+      const more = gatherCandidates(true);
+      const stillNeed = 3 - distractors.length;
+      const moreFresh = [...more].filter(s => !distractors.some(d => d.toLowerCase() === s.toLowerCase()) && !round.recentOptions.includes(s.toLowerCase()));
+      const morePool = moreFresh.length >= stillNeed ? moreFresh : [...more].filter(s => !distractors.some(d => d.toLowerCase() === s.toLowerCase()));
+      distractors = distractors.concat(shuffle(morePool).slice(0, stillNeed));
+    }
+
+    const options = shuffle([correct, ...distractors]);
+    markChoiceRecent(target, options);
+    return { target, correct, options, answered: false };
+  }
+
+  function markChoiceRecent(target, options){
+    round.recentOptions.push(target.headword.toLowerCase(), ...options.map(o => o.toLowerCase()));
+    while(round.recentOptions.length > 10) round.recentOptions.shift();
+  }
+
+  const CHOICE_PROMPTS = {
+    synonym: 'Which word is closest in meaning to:',
+    antonym: 'Which word means the OPPOSITE of:',
+  };
+
+  function renderChoiceCard(app, target, progressHtml, kind){
+    choiceState = kind === 'antonym' ? buildAntonymQuestionState(target) : buildSynonymQuestionState(target);
+    choiceState.kind = kind;
+    app.innerHTML = `
+      <div class="card">
+        ${progressHtml}
+        <div class="prompt-label">${CHOICE_PROMPTS[kind]}</div>
+        <div class="headword">${escapeHtml(target.headword)}</div>
+        <div class="pos">${escapeHtml(target.partOfSpeech)}</div>
+        <div class="options">
+          ${choiceState.options.map(o => `<button class="option" data-opt="${escapeHtml(o)}">${escapeHtml(o)}</button>`).join('')}
+        </div>
+        <div class="feedback" id="feedback"></div>
+        <div class="actions" id="actions"></div>
+      </div>
+    `;
+    app.querySelectorAll('.option').forEach(btn => {
+      btn.addEventListener('click', () => handleChoiceAnswer(btn));
+    });
+  }
+
+  function handleChoiceAnswer(btn){
+    if(choiceState.answered) return;
+    choiceState.answered = true;
+    const chosen = btn.dataset.opt;
+    const isCorrect = chosen.toLowerCase() === choiceState.correct.toLowerCase();
+    const target = choiceState.target;
+
+    const drillType = mode === 'mistakes' ? 'synonym' : mode;
+    const result = progressStore.recordResult(target.id, drillType, isCorrect);
+    const mastered = result === 'mastered';
+    if(isCorrect) round.correct++;
+    if(mastered) { round.masteredCount++; updateReviewBadge(); }
+
+    document.querySelectorAll('.option').forEach(b => {
+      b.disabled = true;
+      if(b.dataset.opt.toLowerCase() === choiceState.correct.toLowerCase()) b.classList.add('correct');
+      else if(b === btn) b.classList.add('incorrect');
+    });
+
+    const optDefs = choiceState.options.map(opt => ({ word: opt, def: defOf(opt) }));
+    const resultLabel = mastered
+      ? `<div class="correct-text">Correct! <span class="mastered-tag">⭐ Mastered!</span></div>`
+      : `<div class="${isCorrect ? 'correct-text' : 'incorrect-text'}">${isCorrect ? 'Correct!' : 'Not quite.'}</div>`;
+
+    document.getElementById('feedback').innerHTML = `
+      ${resultLabel}
+      <div class="def-list">
+        <div class="def-row def-target">
+          <span class="def-word">${escapeHtml(target.headword)}</span> — <span class="def-text">${escapeHtml(target.definition)}</span>
+        </div>
+        <div class="def-divider">Options</div>
+        ${optDefs.map(({word, def}) => {
+          const isC = word.toLowerCase() === choiceState.correct.toLowerCase();
+          return `<div class="def-row${isC ? ' def-correct' : ''}"><span class="def-word">${escapeHtml(word)}</span>${def ? ` — <span class="def-text">${escapeHtml(def)}</span>` : ''}</div>`;
+        }).join('')}
+      </div>
+      <div class="example">"${escapeHtml(target.exampleSentence)}"</div>
+    `;
+    const isLast = round.index + 1 >= round.items.length;
+    document.getElementById('actions').innerHTML = `<button class="next-btn" id="nextBtn">${isLast ? 'See results' : 'Next word'}</button>`;
+    document.getElementById('nextBtn').addEventListener('click', finishQuestion);
+  }
+
+  // ---------- Gradient Ordering ----------
+  function wordTile(word){
+    return `<div class="tile" data-id="${word.id}" draggable="true">${escapeHtml(word.headword)}</div>`;
+  }
+
+  function renderGradientCard(app, group, progressHtml){
+    gradState = {
+      words: group,
+      bank: shuffle(group.map(w => w.id)),
+      slots: new Array(group.length).fill(null),
+      answered: false,
+      progressHtml,
+    };
+    renderGradientQuestion();
+  }
+
+  function renderGradientQuestion(){
+    const app = document.getElementById('app');
+    const { words, bank, slots, answered, progressHtml } = gradState;
+    const byId = Object.fromEntries(words.map(w => [w.id, w]));
+
+    app.innerHTML = `
+      <div class="card">
+        ${progressHtml}
+        <div class="prompt-label">Order these words from <strong>mildest</strong> to <strong>most intense</strong>:</div>
+        <div class="connotation-tag">${capitalize(words[0].connotation)} feelings</div>
+        <div class="scale">
+          <div class="scale-label">Mildest</div>
+          <div class="slots">
+            ${slots.map(id => `<div class="slot">${id ? wordTile(byId[id]) : ''}</div>`).join('')}
+          </div>
+          <div class="scale-label">Most intense</div>
+        </div>
+        <div class="bank">
+          ${bank.map(id => id ? wordTile(byId[id]) : '').join('')}
+        </div>
+        <div class="feedback" id="feedback"></div>
+        <div class="actions" id="actions">
+          ${answered ? '' : `<button class="check-btn" id="checkBtn" ${slots.includes(null) ? 'disabled' : ''}>Check order</button>`}
+        </div>
+      </div>
+    `;
+
+    if(!answered){
+      // Tap-to-place is the primary interaction: tap a bank tile to drop it
+      // into the next empty slot, tap a placed tile to send it back.
+      app.querySelectorAll('.bank .tile').forEach(el => {
+        el.addEventListener('click', () => placeInSlot(el.dataset.id));
+      });
+      app.querySelectorAll('.slot .tile').forEach(el => {
+        el.addEventListener('click', () => returnToBank(el.dataset.id));
+      });
+
+      // Optional drag-and-drop on top of tap.
+      app.querySelectorAll('.tile').forEach(el => {
+        el.addEventListener('dragstart', e => {
+          e.dataTransfer.setData('text/plain', el.dataset.id);
+          e.dataTransfer.effectAllowed = 'move';
+        });
+      });
+      app.querySelectorAll('.slot').forEach((slotEl, i) => {
+        slotEl.addEventListener('dragover', e => e.preventDefault());
+        slotEl.addEventListener('drop', e => {
+          e.preventDefault();
+          const id = e.dataTransfer.getData('text/plain');
+          if(id) moveToSlot(id, i);
+        });
+      });
+      const bankEl = app.querySelector('.bank');
+      bankEl.addEventListener('dragover', e => e.preventDefault());
+      bankEl.addEventListener('drop', e => {
+        e.preventDefault();
+        const id = e.dataTransfer.getData('text/plain');
+        if(id) returnToBank(id);
+      });
+
+      const checkBtn = document.getElementById('checkBtn');
+      if(checkBtn) checkBtn.addEventListener('click', checkGradientOrder);
+    }
+  }
+
+  function placeInSlot(id){
+    const emptyIdx = gradState.slots.indexOf(null);
+    if(emptyIdx === -1) return;
+    moveToSlot(id, emptyIdx);
+  }
+
+  // Moves a tile (from the bank or another slot) into slot `targetIdx`,
+  // swapping with whatever already occupied that slot, if anything.
+  function moveToSlot(id, targetIdx){
+    if(gradState.answered) return;
+    const slotIdx = gradState.slots.indexOf(id);
+    const bankIdx = gradState.bank.indexOf(id);
+    if(slotIdx === targetIdx) return;
+    const occupant = gradState.slots[targetIdx];
+
+    if(slotIdx !== -1){
+      gradState.slots[slotIdx] = occupant;
+      gradState.slots[targetIdx] = id;
+    } else if(bankIdx !== -1){
+      gradState.slots[targetIdx] = id;
+      gradState.bank[bankIdx] = occupant || null;
+    } else {
+      return;
+    }
+    renderGradientQuestion();
+  }
+
+  function returnToBank(id){
+    if(gradState.answered) return;
+    const slotIdx = gradState.slots.indexOf(id);
+    if(slotIdx === -1) return;
+    gradState.slots[slotIdx] = null;
+    const emptyBankIdx = gradState.bank.indexOf(null);
+    if(emptyBankIdx !== -1) gradState.bank[emptyBankIdx] = id;
+    else gradState.bank.push(id);
+    renderGradientQuestion();
+  }
+
+  function checkGradientOrder(){
+    if(gradState.slots.includes(null)) return;
+    gradState.answered = true;
+
+    const byId = Object.fromEntries(gradState.words.map(w => [w.id, w]));
+    const ranks = gradState.slots.map(id => byId[id].intensityRank);
+    let correct = true;
+    for(let i = 1; i < ranks.length; i++){
+      if(ranks[i] < ranks[i - 1]){ correct = false; break; }
+    }
+
+    if(correct) round.correct++;
+    gradState.words.forEach(w => progressStore.recordResult(w.id, 'gradient', correct));
+    updateReviewBadge();
+
+    document.querySelectorAll('.slot').forEach((slotEl, i) => {
+      const tile = slotEl.querySelector('.tile');
+      if(!tile) return;
+      let ok = true;
+      if(i > 0 && ranks[i] < ranks[i - 1]) ok = false;
+      if(i < ranks.length - 1 && ranks[i] > ranks[i + 1]) ok = false;
+      tile.classList.add(ok ? 'correct' : 'incorrect');
+    });
+
+    const orderedWords = [...gradState.words].sort((a, b) => a.intensityRank - b.intensityRank);
+
+    document.getElementById('feedback').innerHTML = `
+      <div class="${correct ? 'correct-text' : 'incorrect-text'}">${correct ? 'Well ordered!' : 'Not quite right.'}</div>
+      <div class="def-divider">Correct order — mildest to most intense</div>
+      <div class="def-list">
+        ${orderedWords.map(w => `<div class="def-row"><span class="def-word">${escapeHtml(w.headword)}</span> — <span class="def-text">${escapeHtml(w.definition)}</span></div>`).join('')}
+      </div>
+    `;
+    const isLast = round.index + 1 >= round.items.length;
+    document.getElementById('actions').innerHTML = `<button class="next-btn" id="nextBtn">${isLast ? 'See results' : 'Next set'}</button>`;
+    document.getElementById('nextBtn').addEventListener('click', finishQuestion);
+  }
+
+  // ---------- Morphology Builder ----------
+  function renderMorphCard(app, rootItem, progressHtml){
+    const exampleWord = rootItem.words[Math.floor(Math.random() * rootItem.words.length)];
+    const distractors = shuffle(MORPH_ROOTS.filter(r => r.id !== rootItem.id))
+      .slice(0, 3)
+      .map(r => r.childGloss);
+    const options = shuffle([rootItem.childGloss, ...distractors]);
+    morphState = { rootItem, exampleWord, correct: rootItem.childGloss, options, answered: false };
+
+    app.innerHTML = `
+      <div class="card">
+        ${progressHtml}
+        <div class="prompt-label">What does the root <strong>${escapeHtml(rootItem.root)}</strong> mean?</div>
+        <div class="headword">${escapeHtml(exampleWord.word)}</div>
+        <div class="pos">${escapeHtml(exampleWord.breakdown)}</div>
+        <div class="options">
+          ${options.map(o => `<button class="option" data-opt="${escapeHtml(o)}">${escapeHtml(o)}</button>`).join('')}
+        </div>
+        <div class="feedback" id="feedback"></div>
+        <div class="actions" id="actions"></div>
+      </div>
+    `;
+    app.querySelectorAll('.option').forEach(btn => {
+      btn.addEventListener('click', () => handleMorphAnswer(btn));
+    });
+  }
+
+  function handleMorphAnswer(btn){
+    if(morphState.answered) return;
+    morphState.answered = true;
+    const chosen = btn.dataset.opt;
+    const isCorrect = chosen === morphState.correct;
+    if(isCorrect) round.correct++;
+    progressStore.recordResult(morphState.rootItem.id, 'morphology', isCorrect);
+    updateReviewBadge();
+
+    document.querySelectorAll('.option').forEach(b => {
+      b.disabled = true;
+      if(b.dataset.opt === morphState.correct) b.classList.add('correct');
+      else if(b === btn) b.classList.add('incorrect');
+    });
+
+    const wordRows = morphState.rootItem.words.map(w => {
+      const def = defOf(w.word) || w.meaning;
+      return `<div class="morph-word">
+        <span class="def-word">${escapeHtml(w.word)}</span> — <span class="def-text-sm">${escapeHtml(w.breakdown)}</span>
+        <div class="def-text">${escapeHtml(def)}</div>
+      </div>`;
+    }).join('');
+
+    document.getElementById('feedback').innerHTML = `
+      <div class="${isCorrect ? 'correct-text' : 'incorrect-text'}">${isCorrect ? 'Correct!' : 'Not quite.'}</div>
+      <div class="definition">The root <strong>${escapeHtml(morphState.rootItem.root)}</strong> (${escapeHtml(morphState.rootItem.origin)}) means "<strong>${escapeHtml(morphState.rootItem.meaning)}</strong>"</div>
+      <div class="def-divider">Word family</div>
+      <div class="morph-family">${wordRows}</div>
+    `;
+    const isLast = round.index + 1 >= round.items.length;
+    document.getElementById('actions').innerHTML = `<button class="next-btn" id="nextBtn">${isLast ? 'See results' : 'Next root'}</button>`;
+    document.getElementById('nextBtn').addEventListener('click', finishQuestion);
+  }
+
+  // ---------- Review badge ----------
+  function updateReviewBadge(){
+    const n = progressStore.getStillLearningCount();
+    const badge = document.getElementById('reviewBadge');
+    if(n === 0){
+      badge.classList.add('hidden');
+    } else {
+      badge.textContent = `Words to review: ${n}`;
+      badge.classList.remove('hidden');
+    }
+  }
+
+  // ---------- Mode switching & top controls ----------
+  document.querySelectorAll('.tab').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      mode = btn.dataset.mode;
+      currentCategory = null;
+      appState = 'select';
+      renderApp();
+    });
+  });
+
+  document.getElementById('reviewBadge').addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+    mode = 'mistakes';
+    currentCategory = null;
+    appState = 'select';
+    renderApp();
+  });
+
+  document.getElementById('resetBtn').addEventListener('click', () => {
+    const confirmed = confirm(
+      'This will permanently clear ALL saved progress — your review list and all streak/mastery history. Are you sure?'
+    );
+    if(!confirmed) return;
+    progressStore.clear();
+    updateReviewBadge();
+    mode = 'synonym';
+    currentCategory = null;
+    appState = 'select';
+    document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+    document.querySelector('.tab[data-mode="synonym"]').classList.add('active');
+    renderApp();
+  });
+
+  document.getElementById('app').innerHTML = '<div class="select-card"><p style="color:var(--muted);text-align:center">Loading word data…</p></div>';
+
+  Promise.all([
+    fetch('hummingbird_vocab_y5.json').then(r => { if(!r.ok) throw new Error(r.statusText); return r.json(); }),
+    fetch('hummingbird_morphology.json').then(r => { if(!r.ok) throw new Error(r.statusText); return r.json(); }),
+    fetch('supporting_definitions.json').then(r => { if(!r.ok) throw new Error(r.statusText); return r.json(); })
+  ]).then(([corpusData, morphData, supportData]) => {
+    WORDS = corpusData.words;
+    MORPH_ROOTS = morphData.roots;
+    SUPPORT_DEFS = supportData.definitions;
+
+    const bands = [...new Set(WORDS.map(w => w.yearBand))].sort((a, b) => a - b);
+    const yearSelect = document.getElementById('yearBand');
+    yearSelect.innerHTML = bands.map(b =>
+      `<option value="${b}" ${b === settings.yearBand ? 'selected' : ''}>Year ${b}</option>`
+    ).join('');
+    yearSelect.addEventListener('change', e => {
+      settings.yearBand = parseInt(e.target.value, 10);
+      appState = 'select';
+      renderApp();
+    });
+
+    document.getElementById('scopeBelow').addEventListener('change', e => {
+      settings.includeBelow = e.target.checked;
+      appState = 'select';
+      renderApp();
+    });
+
+    updateReviewBadge();
+    renderApp();
+  }).catch(err => {
+    document.getElementById('app').innerHTML = `
+      <div class="select-card">
+        <p style="color:var(--red);text-align:center">
+          <strong>Failed to load word data.</strong><br>
+          ${escapeHtml(err.message)}<br>
+          <em>Open this app via a local server, not directly as a file.</em>
+        </p>
+      </div>`;
+  });
+</script>
+</body>
+</html>
